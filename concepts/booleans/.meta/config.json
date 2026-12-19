@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal's boolean type holds true or false, and the operators not, and, or and xor combine booleans, with and and or evaluated left to right and short-circuited.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

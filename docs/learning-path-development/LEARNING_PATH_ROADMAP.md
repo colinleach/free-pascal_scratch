@@ -50,7 +50,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lasagna* (`lasagna`, existing story, from `julia/lasagna`): compute preparation, remaining and total cooking times with simple functions.
 - **Note**: The introduction explains the stub's `raise ENotImplemented...` line in a sentence, as the line to replace; `exceptions` teaches `raise` properly.
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: The `boolean` type, `true` and `false`, `and`, `or`, `not` and `xor`, short-circuit evaluation, and precedence (`not` before `and` before `or` and `xor`).

@@ -202,8 +202,9 @@ Report which checks ran and their results; if one could not run, say so, and nev
    A test that passes before it, or a different exception, means the stub gives something away or the tests call something unexpected.
 
 4. The exercise is accretive: for each task K, a solution with tasks 1..K done and the rest still stubs passes every test of tasks 1..K.
-   Write each partial solution to `$tmp/$pascal`, never over the stub, and run `make -B test=all`: every test of tasks 1..K should be `ok`, followed only by `not ok 0 - Please implement your solution.` (nothing, for the last task).
+   Write each partial solution to `$tmp/$pascal`, never over the stub, delete `$tmp/build`, and run `make -B test=all`: every test of tasks 1..K should be `ok`, followed only by `not ok 0 - Please implement your solution.` (nothing, for the last task).
    A test of an early task that calls a later task's routine fails this check: reorder the tasks or the tests.
+   Delete `build/` before each run: `make -B` rebuilds, but the compiler can reuse a unit compiled in the same second from an earlier file, and report results for the wrong solution.
 
 5. Each example in the instructions gives the result shown, with the exemplar.
    In `$tmp`, with the exemplar as `$pascal`, write a program that `uses` the unit and prints each example's result with `writeln`, and compile it with `fpc -l- -v0 -Sa -Cr -Sehnw <program>.pas`.
