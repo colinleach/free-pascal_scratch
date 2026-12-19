@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal's comparison operators, such as = and <>, give a boolean, and if ... then ... else runs one statement or another; comparisons combined with and or or need parentheses, and there is no semicolon before else.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

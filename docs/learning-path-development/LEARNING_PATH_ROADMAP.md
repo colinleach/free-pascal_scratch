@@ -65,7 +65,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The exercise must not need `if` or comparisons, since `conditionals` is not one of its prerequisites.
   Real results are tested with the `double` overload and a tolerance.
 
-### `conditionals`
+### `conditionals` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: The comparison operators `=`, `<>`, `<`, `>`, `<=` and `>=`, parentheses around comparisons combined with `and` and `or`, `if ... then ... else`, `else if` chains, compound statements with `begin ... end`, and no semicolon before `else`.

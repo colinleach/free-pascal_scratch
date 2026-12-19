@@ -67,6 +67,18 @@
           "booleans"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "9bbfbdf5-5088-498a-a282-1b9269dd17c5",
+        "concepts": [
+          "conditionals"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -905,6 +917,11 @@
       "uuid": "2929bf38-d8b5-41ad-a87a-a39028f53a20",
       "slug": "numbers",
       "name": "Numbers"
+    },
+    {
+      "uuid": "eb8b638f-3c66-4526-8917-fdae38d4455a",
+      "slug": "conditionals",
+      "name": "Conditionals"
     }
   ],
   "key_features": [
