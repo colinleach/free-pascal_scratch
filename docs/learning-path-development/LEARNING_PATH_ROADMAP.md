@@ -137,12 +137,14 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Pascal's sets hold only small ordinal values, so string-set stories such as `cater-waiter` do not fit.
   Tests compare sets as text, such as `[pmRead, pmWrite]`, written by a helper in `TestCases.pas`.
 
-### `records`
+### `records` ✅
 
 - **Prerequisites**: `procedures`
 - **Teaches**: Record types, fields, record values being copied on assignment, passing a record as a `var` parameter to change it, functions returning records, and comparing records field by field.
   `about.md` also covers `with`, variant records and record constants.
-- **Concept Exercise**: *Need for Speed* (`need-for-speed`, existing story, from `go/need-for-speed`): create a remote-controlled car and a track, drive the car, and check whether it can finish.
+- **Concept Exercise**: *Need for Speed* (`need-for-speed`, existing story, from `go/need-for-speed`): create a remote-controlled car and a track, drive the car through a `var` parameter, and check whether it can finish.
+- **Note**: The stub declares `TCar` and `TTrack` (decided 2026-12-19), since the tests read their fields, and the instructions show them.
+  Tests compare a car as text, written by a helper in `TestCases.pas`.
 
 ### `overloading`
 

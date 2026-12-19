@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal record groups named fields into one value; records are copied on assignment, can be returned from functions or changed through var parameters, and are compared field by field.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -8,7 +8,7 @@ It was started on 2026-12-19.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
-- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`), `dynamic-arrays` (`elyses-enchantments`), `procedures` (`lasagna-master`), `default-parameters` (`lillys-lasagna-leftovers`), `enums` (`logs-logs-logs`) and `sets` (`attack-of-the-trolls`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
+- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`), `dynamic-arrays` (`elyses-enchantments`), `procedures` (`lasagna-master`), `default-parameters` (`lillys-lasagna-leftovers`), `enums` (`logs-logs-logs`), `sets` (`attack-of-the-trolls`) and `records` (`need-for-speed`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
 
 ## Decisions
 
@@ -18,6 +18,9 @@ It was started on 2026-12-19.
 - **Stubs**: concept stubs follow the practice stubs, raising `ENotImplemented.Create('Please implement your solution.')` in each routine.
   The reporter stops the whole run at the first such exception, so a student sees the tests of the tasks they have done, then that message.
   The alternative, a different message, would report every unwritten task as an error instead; revisit this if the first exercises show a need.
+- **Record types in stubs (`records`, 2026-12-19)**: the user chose that the `need-for-speed` stub declares `TCar` and `TTrack` with their fields, since the tests read the fields and the stub must compile.
+  The Ballerina fork's way round this, converting at run time, has no Pascal equivalent.
+  Later exercises with record or class types still decide this one by one, as the roadmap's open question says.
 
 ## The test runner
 

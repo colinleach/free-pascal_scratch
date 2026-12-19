@@ -58,6 +58,7 @@ enums --sets--> sets["attack-of-the-trolls"]
 style sets fill:#0f0
 
 procedures --records--> records["need-for-speed"]
+style records fill:#0f0
 
 records --overloading--> overloading["wizards-and-warriors-2"]
 enums --overloading--> overloading["wizards-and-warriors-2"]

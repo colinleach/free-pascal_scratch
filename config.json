@@ -200,6 +200,18 @@
           "enums"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "need-for-speed",
+        "name": "Need for Speed",
+        "uuid": "909e7d10-e728-4ba3-8c51-4c9e9d1fddd6",
+        "concepts": [
+          "records"
+        ],
+        "prerequisites": [
+          "procedures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1093,6 +1105,11 @@
       "uuid": "e107a51c-27c5-4583-8b89-41e801a8fd0f",
       "slug": "sets",
       "name": "Sets"
+    },
+    {
+      "uuid": "ec55adab-d662-49a4-b324-08d9bd61ea72",
+      "slug": "records",
+      "name": "Records"
     }
   ],
   "key_features": [
