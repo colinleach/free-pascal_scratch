@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal string is written in single quotes and indexed from 1; + joins strings, and Length, Copy, Pos, Trim, UpperCase and IntToStr are among the routines that work with them.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

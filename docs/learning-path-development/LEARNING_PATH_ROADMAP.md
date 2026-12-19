@@ -71,7 +71,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: The comparison operators `=`, `<>`, `<`, `>`, `<=` and `>=`, parentheses around comparisons combined with `and` and `or`, `if ... then ... else`, `else if` chains, compound statements with `begin ... end`, and no semicolon before `else`.
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: String literals in single quotes, `''` for a quote, `+` for concatenation, `Length`, indexing from 1, `Copy`, `Pos`, `Trim`, `UpperCase` and `LowerCase`, comparing strings with `=` and `<`, `IntToStr` and `StrToInt`, and strings being copied on assignment.
