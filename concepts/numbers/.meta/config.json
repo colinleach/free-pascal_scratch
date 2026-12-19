@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal has integer types, such as integer and Int64, and real types, such as double; / always gives a real, div and mod work on integers, and Trunc and Round turn a real into an integer.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

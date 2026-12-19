@@ -57,7 +57,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): decide which rescue actions are possible from boolean flags.
 - **Note**: No comparisons yet, so the tasks use only boolean parameters, which keeps precedence with comparisons for `conditionals`.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `booleans`
 - **Teaches**: `integer` (32 bits in ObjFPC mode) and `Int64`, `double` and `real`, numeric literals, `+`, `-` and `*`, `/` always giving a real, `div` truncating towards zero and `mod` taking the sign of the dividend, an integer converting to a real by itself but not back, `Trunc` and `Round` (which rounds halves to even), `Abs`, `Sqr`, and `ERangeError` from a value too big for its variable under the track's range checks.

@@ -55,6 +55,18 @@
           "basics"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "currency-exchange",
+        "name": "Currency Exchange",
+        "uuid": "82138b1f-1cc2-4617-86d6-daffb506f7e2",
+        "concepts": [
+          "numbers"
+        ],
+        "prerequisites": [
+          "booleans"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -888,6 +900,11 @@
       "uuid": "2b3aec75-b24c-4113-9855-ccd7b35796de",
       "slug": "booleans",
       "name": "Booleans"
+    },
+    {
+      "uuid": "2929bf38-d8b5-41ad-a87a-a39028f53a20",
+      "slug": "numbers",
+      "name": "Numbers"
     }
   ],
   "key_features": [
