@@ -152,11 +152,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Overloaded routines with the `overload` directive, how the compiler chooses between them, and when an overload and a default parameter clash.
 - **Concept Exercise**: *Wizards and Warriors 2* (`wizards-and-warriors-2`, existing story, from `csharp/wizards-and-warriors-2`): describe characters, destinations and journeys with five overloads of one function, on records rather than classes; the journey without a travel method is an overload, not a default parameter.
 
-### `operator-overloading`
+### `operator-overloading` ✅
 
 - **Prerequisites**: `overloading`
 - **Teaches**: Declaring operators on records with `operator`, arithmetic and comparison operators, and the assignment operator `:=` for conversions.
-- **Concept Exercise**: *Hyperia Forex* (`hyperia-forex`, existing story, from `csharp/hyperia-forex`, as on the Fortran track): compare, add and scale currency amounts.
+- **Concept Exercise**: *Hyperia Forex* (`hyperia-forex`, existing story, from `csharp/hyperia-forex`, as on the Fortran track): compare, add and scale currency amounts, convert them to dollars with `:=`, and write `<=` from scratch.
 
 ### `string-formatting`
 

@@ -66,6 +66,7 @@ default-parameters --overloading--> overloading["wizards-and-warriors-2"]
 style overloading fill:#0f0
 
 overloading --operator-overloading--> operator-overloading["hyperia-forex"]
+style operator-overloading fill:#0f0
 
 strings --string-formatting--> string-formatting["party-robot"]
 

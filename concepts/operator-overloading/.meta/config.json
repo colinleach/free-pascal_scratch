@@ -1,0 +1,7 @@
+{
+  "blurb": "Operator overloading gives operators such as +, = and := a meaning for new types, such as records.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
