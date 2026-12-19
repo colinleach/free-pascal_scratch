@@ -7,7 +7,7 @@ It was started on 2026-12-19.
 ## Where things stand
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
-- There is no roadmap yet: the `syllabus-design` skill writes `LEARNING_PATH_ROADMAP.md` once the user agrees to a proposal.
+- The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
 - There are no concepts or concept exercises yet.
 
 ## Decisions

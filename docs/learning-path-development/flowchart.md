@@ -1,0 +1,88 @@
+# Concept tree for the Free Pascal syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Green boxes have the concept and its exercise written; white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `interfaces`, `string-lists`.
+
+```mermaid
+graph TD
+
+start(("Start")) --basics--> basics["lasagna"]
+
+basics --booleans--> booleans["annalyns-infiltration"]
+
+booleans --numbers--> numbers["currency-exchange"]
+
+numbers --conditionals--> conditionals["cars-assemble"]
+
+conditionals --strings--> strings["log-levels"]
+
+conditionals --loops--> loops["interest-is-interesting"]
+
+strings --case-statements--> case-statements["blackjack"]
+
+strings --chars--> chars["squeaky-clean"]
+loops --chars--> chars["squeaky-clean"]
+
+loops --arrays--> arrays["bird-watcher"]
+
+arrays --dynamic-arrays--> dynamic-arrays["elyses-enchantments"]
+
+arrays --procedures--> procedures["lasagna-master"]
+
+procedures --default-parameters--> default-parameters["lillys-lasagna-leftovers"]
+
+case-statements --enums--> enums["logs-logs-logs"]
+
+enums --sets--> sets["attack-of-the-trolls"]
+
+procedures --records--> records["need-for-speed"]
+
+records --overloading--> overloading["wizards-and-warriors-2"]
+enums --overloading--> overloading["wizards-and-warriors-2"]
+default-parameters --overloading--> overloading["wizards-and-warriors-2"]
+
+overloading --operator-overloading--> operator-overloading["hyperia-forex"]
+
+strings --string-formatting--> string-formatting["party-robot"]
+
+dynamic-arrays --multi-dimensional-arrays--> multi-dimensional-arrays["exercism-matrix"]
+
+dynamic-arrays --procedural-types--> procedural-types["cheese-club"]
+procedures --procedural-types--> procedural-types["cheese-club"]
+
+conditionals --integer-types--> integer-types["hyperinflation-hits-hyperia"]
+
+conditionals --bitwise-operations--> bitwise-operations["secrets"]
+
+conditionals --recursion--> recursion["pipers-pie"]
+
+records --pointers--> pointers["election-day"]
+
+string-formatting --exceptions--> exceptions["calculator-conundrum"]
+case-statements --exceptions--> exceptions["calculator-conundrum"]
+
+records --classes--> classes["ellens-alien-game"]
+exceptions --classes--> classes["ellens-alien-game"]
+
+classes --properties--> properties["weighing-machine"]
+
+classes --inheritance--> inheritance["wizards-and-warriors"]
+
+classes --dictionaries--> dictionaries["gross-store"]
+
+dictionaries --generics--> generics["treasure-chest"]
+
+classes --regular-expressions--> regular-expressions["regular-chatbot"]
+
+string-formatting --randomness--> randomness["captains-log"]
+
+exceptions --dates-times--> dates-times["booking-up-for-beauty"]
+```
