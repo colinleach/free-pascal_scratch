@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal set holds values of a small ordinal type, such as an enumeration, with no repeats; in checks for a value, +, - and * combine sets, Include and Exclude change them, and = and <= compare them.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

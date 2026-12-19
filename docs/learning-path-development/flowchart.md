@@ -55,6 +55,7 @@ case-statements --enums--> enums["logs-logs-logs"]
 style enums fill:#0f0
 
 enums --sets--> sets["attack-of-the-trolls"]
+style sets fill:#0f0
 
 procedures --records--> records["need-for-speed"]
 

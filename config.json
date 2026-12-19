@@ -188,6 +188,18 @@
           "case-statements"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "attack-of-the-trolls",
+        "name": "Attack of the Trolls",
+        "uuid": "f26046f6-939c-44a9-b6c7-bfeb260c03c2",
+        "concepts": [
+          "sets"
+        ],
+        "prerequisites": [
+          "enums"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1076,6 +1088,11 @@
       "uuid": "f501361f-597f-4f4d-bbc5-a77ffb02994e",
       "slug": "enums",
       "name": "Enums"
+    },
+    {
+      "uuid": "e107a51c-27c5-4583-8b89-41e801a8fd0f",
+      "slug": "sets",
+      "name": "Sets"
     }
   ],
   "key_features": [

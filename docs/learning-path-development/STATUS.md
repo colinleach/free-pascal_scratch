@@ -8,7 +8,7 @@ It was started on 2026-12-19.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
-- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`), `dynamic-arrays` (`elyses-enchantments`), `procedures` (`lasagna-master`), `default-parameters` (`lillys-lasagna-leftovers`) and `enums` (`logs-logs-logs`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
+- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`), `dynamic-arrays` (`elyses-enchantments`), `procedures` (`lasagna-master`), `default-parameters` (`lillys-lasagna-leftovers`), `enums` (`logs-logs-logs`) and `sets` (`attack-of-the-trolls`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
 
 ## Decisions
 

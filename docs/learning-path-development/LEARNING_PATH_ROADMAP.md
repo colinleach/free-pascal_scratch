@@ -129,12 +129,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Logs, Logs, Logs!* (`logs-logs-logs`, existing story, from `csharp/logs-logs-logs`, as on the Ballerina track): parse log levels into an enumeration, convert them to a short format with `case`, spot problem levels by comparing them, and escalate a level with `Succ`.
 - **Note**: Tests compare enumeration results as names, written with `WriteStr`.
 
-### `sets`
+### `sets` ✅
 
 - **Prerequisites**: `enums`
 - **Teaches**: `set of` an ordinal type, set constructors such as `[Read, Write]` and `['a'..'z']`, `in`, `+`, `-` and `*`, `Include` and `Exclude`, comparing sets, and the empty set `[]`.
-- **Concept Exercise**: *Attack of the Trolls* (`attack-of-the-trolls`, existing story, from `csharp/attack-of-the-trolls`, where it teaches flag enums): grant, revoke and check a user's permissions.
+- **Concept Exercise**: *Attack of the Trolls* (`attack-of-the-trolls`, existing story, from `csharp/attack-of-the-trolls`, where it teaches flag enums): give an account type its default permissions, grant and revoke permissions with `+` and `-`, check one with `in`, and compare an account's permissions with its defaults.
 - **Note**: Pascal's sets hold only small ordinal values, so string-set stories such as `cater-waiter` do not fit.
+  Tests compare sets as text, such as `[pmRead, pmWrite]`, written by a helper in `TestCases.pas`.
 
 ### `records`
 
