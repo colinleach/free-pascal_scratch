@@ -238,6 +238,18 @@
           "overloading"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "party-robot",
+        "name": "Party Robot",
+        "uuid": "1c7e25cc-b52f-4334-91d5-1fcc0fd567d7",
+        "concepts": [
+          "string-formatting"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1146,6 +1158,11 @@
       "uuid": "6ca7df22-8ed9-4b65-9b78-667e19c79fef",
       "slug": "operator-overloading",
       "name": "Operator Overloading"
+    },
+    {
+      "uuid": "74f19bcf-452c-4598-83ea-c7948b03194a",
+      "slug": "string-formatting",
+      "name": "String Formatting"
     }
   ],
   "key_features": [

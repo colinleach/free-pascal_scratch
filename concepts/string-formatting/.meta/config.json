@@ -1,0 +1,7 @@
+{
+  "blurb": "Format builds strings from a template with placeholders, with control over widths, padding and the digits of real numbers; FloatToStr, FloatToStrF, Str and StringOfChar help too.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

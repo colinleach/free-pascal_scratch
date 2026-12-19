@@ -158,11 +158,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Declaring operators on records with `operator`, arithmetic and comparison operators, and the assignment operator `:=` for conversions.
 - **Concept Exercise**: *Hyperia Forex* (`hyperia-forex`, existing story, from `csharp/hyperia-forex`, as on the Fortran track): compare, add and scale currency amounts, convert them to dollars with `:=`, and write `<=` from scratch.
 
-### `string-formatting`
+### `string-formatting` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `Format` with `%s`, `%d`, `%f` and `%.2f`, widths and padding, `FloatToStr` and `FloatToStrF`, `Str` with width and precision, and `StringOfChar`.
-- **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings.
+- **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings, and write a line of the seating plan with `StringOfChar`.
 
 ### `multi-dimensional-arrays`
 

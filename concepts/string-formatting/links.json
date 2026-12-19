@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/sysutils/format.html",
+    "description": "Free Pascal RTL reference: Format"
+  },
+  {
+    "url": "https://wiki.freepascal.org/Format_function",
+    "description": "Free Pascal wiki: Format function"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/sysutils/floattostrf.html",
+    "description": "Free Pascal RTL reference: FloatToStrF"
+  }
+]
