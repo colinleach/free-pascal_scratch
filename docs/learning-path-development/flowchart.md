@@ -30,6 +30,7 @@ conditionals --strings--> strings["log-levels"]
 style strings fill:#0f0
 
 conditionals --loops--> loops["interest-is-interesting"]
+style loops fill:#0f0
 
 strings --case-statements--> case-statements["blackjack"]
 

@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal has three loops: for ... to and for ... downto count a variable over a range, while ... do tests its condition before each run, and repeat ... until tests it after; break and continue leave a loop or a run early.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -77,7 +77,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: String literals in single quotes, `''` for a quote, `+` for concatenation, `Length`, indexing from 1, `Copy`, `Pos`, `Trim`, `UpperCase` and `LowerCase`, comparing strings with `=` and `<`, `IntToStr` and `StrToInt`, and strings being copied on assignment.
 - **Concept Exercise**: *Log Levels* (`log-levels`, existing story, from `julia/log-levels`, adapted as on the Scheme and Ballerina tracks): extract the level and message from log lines, and reformat them.
 
-### `loops`
+### `loops` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `for ... to` and `for ... downto`, `while ... do`, `repeat ... until`, `break` and `continue`, `Inc` and `Dec`, and that a `for` loop's variable cannot be changed in the loop.
