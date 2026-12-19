@@ -8,7 +8,7 @@ It was started on 2026-12-19.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
-- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`), `dynamic-arrays` (`elyses-enchantments`), `procedures` (`lasagna-master`), `default-parameters` (`lillys-lasagna-leftovers`), `enums` (`logs-logs-logs`), `sets` (`attack-of-the-trolls`) and `records` (`need-for-speed`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
+- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`), `dynamic-arrays` (`elyses-enchantments`), `procedures` (`lasagna-master`), `default-parameters` (`lillys-lasagna-leftovers`), `enums` (`logs-logs-logs`), `sets` (`attack-of-the-trolls`), `records` (`need-for-speed`) and `overloading` (`wizards-and-warriors-2`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
 
 ## Decisions
 
@@ -21,6 +21,7 @@ It was started on 2026-12-19.
 - **Record types in stubs (`records`, 2026-12-19)**: the user chose that the `need-for-speed` stub declares `TCar` and `TTrack` with their fields, since the tests read the fields and the stub must compile.
   The Ballerina fork's way round this, converting at run time, has no Pascal equivalent.
   Later exercises with record or class types still decide this one by one, as the roadmap's open question says.
+- **Contractions in exercise output (`overloading`, 2026-12-19)**: strings that a task returns avoid contractions too, since the instructions and tests show them; `wizards-and-warriors-2` says "You are" and "You have" where the C# exercise says "You're" and "You've".
 
 ## The test runner
 

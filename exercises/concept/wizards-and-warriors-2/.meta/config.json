@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "WizardsAndWarriors2.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "csharp/wizards-and-warriors-2"
+  ],
+  "blurb": "Learn about overloading by describing a role-playing game to its players."
+}

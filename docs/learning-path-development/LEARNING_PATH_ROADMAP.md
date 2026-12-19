@@ -146,11 +146,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The stub declares `TCar` and `TTrack` (decided 2026-12-19), since the tests read their fields, and the instructions show them.
   Tests compare a car as text, written by a helper in `TestCases.pas`.
 
-### `overloading`
+### `overloading` ✅
 
 - **Prerequisites**: `records`, `enums`, `default-parameters`
 - **Teaches**: Overloaded routines with the `overload` directive, how the compiler chooses between them, and when an overload and a default parameter clash.
-- **Concept Exercise**: *Wizards and Warriors 2* (`wizards-and-warriors-2`, existing story, from `csharp/wizards-and-warriors-2`): describe characters, destinations and journeys with overloaded functions, on records rather than classes.
+- **Concept Exercise**: *Wizards and Warriors 2* (`wizards-and-warriors-2`, existing story, from `csharp/wizards-and-warriors-2`): describe characters, destinations and journeys with five overloads of one function, on records rather than classes; the journey without a travel method is an overload, not a default parameter.
 
 ### `operator-overloading`
 

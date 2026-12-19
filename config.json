@@ -212,6 +212,20 @@
           "procedures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "wizards-and-warriors-2",
+        "name": "Wizards and Warriors 2",
+        "uuid": "956a97c6-67ea-4d36-ba6c-7543f28dc7c3",
+        "concepts": [
+          "overloading"
+        ],
+        "prerequisites": [
+          "records",
+          "enums",
+          "default-parameters"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1110,6 +1124,11 @@
       "uuid": "ec55adab-d662-49a4-b324-08d9bd61ea72",
       "slug": "records",
       "name": "Records"
+    },
+    {
+      "uuid": "2a44e85a-9988-476f-9c5b-c5554758023f",
+      "slug": "overloading",
+      "name": "Overloading"
     }
   ],
   "key_features": [
