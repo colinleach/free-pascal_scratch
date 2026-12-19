@@ -122,12 +122,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Default values for parameters, the rule that they come last, and calling a routine with some of them left out.
 - **Concept Exercise**: *Lilly's Lasagna Leftovers* (`lillys-lasagna-leftovers`, existing story, from `common-lisp/lillys-lasagna-leftovers`, as on the Fortran track): cooking times with optional settings.
 
-### `enums`
+### `enums` ✅
 
 - **Prerequisites**: `case-statements`
 - **Teaches**: Enumerated types, `Ord`, `Succ` and `Pred`, `Low` and `High`, `for` over an enumeration, enumerations in `case`, converting to a name with `WriteStr` and from one with `ReadStr`, and subrange types such as `1..8` and `'a'..'z'`.
-- **Concept Exercise**: *Logs, Logs, Logs!* (`logs-logs-logs`, existing story, from `csharp/logs-logs-logs`, as on the Ballerina track): parse log levels into an enumeration, and convert them to codes and short names.
-- **Note**: Tests compare enumeration results through `Ord`, or as names.
+- **Concept Exercise**: *Logs, Logs, Logs!* (`logs-logs-logs`, existing story, from `csharp/logs-logs-logs`, as on the Ballerina track): parse log levels into an enumeration, convert them to a short format with `case`, spot problem levels by comparing them, and escalate a level with `Succ`.
+- **Note**: Tests compare enumeration results as names, written with `WriteStr`.
 
 ### `sets`
 

@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "LogsLogsLogs.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "csharp/logs-logs-logs"
+  ],
+  "blurb": "Learn about enumerations by processing log lines."
+}

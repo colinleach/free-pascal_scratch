@@ -52,6 +52,7 @@ procedures --default-parameters--> default-parameters["lillys-lasagna-leftovers"
 style default-parameters fill:#0f0
 
 case-statements --enums--> enums["logs-logs-logs"]
+style enums fill:#0f0
 
 enums --sets--> sets["attack-of-the-trolls"]
 

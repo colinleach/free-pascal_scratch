@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal enumeration is an ordinal type whose values are a fixed list of names; Ord, Succ, Pred, Low and High work on it, it can select a case statement, and WriteStr gives a value's name.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

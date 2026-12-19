@@ -176,6 +176,18 @@
           "procedures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "logs-logs-logs",
+        "name": "Logs, Logs, Logs!",
+        "uuid": "36dfc8c3-231e-4dec-af5d-04581656d931",
+        "concepts": [
+          "enums"
+        ],
+        "prerequisites": [
+          "case-statements"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1059,6 +1071,11 @@
       "uuid": "7034aaf3-717d-4ac4-bd49-78fb364c6885",
       "slug": "default-parameters",
       "name": "Default Parameters"
+    },
+    {
+      "uuid": "f501361f-597f-4f4d-bbc5-a77ffb02994e",
+      "slug": "enums",
+      "name": "Enums"
     }
   ],
   "key_features": [

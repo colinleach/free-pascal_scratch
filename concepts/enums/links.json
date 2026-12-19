@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refsu4.html",
+    "description": "Free Pascal Reference Guide: Ordinal types, including enumerations and subranges"
+  },
+  {
+    "url": "https://wiki.freepascal.org/Enumerated_types",
+    "description": "Free Pascal wiki: Basic Pascal Tutorial, Enumerated types"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/system/writestr.html",
+    "description": "Free Pascal RTL: WriteStr"
+  }
+]
