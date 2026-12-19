@@ -8,7 +8,7 @@ It was started on 2026-12-19.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
-- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`) and `arrays` (`bird-watcher`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
+- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`) and `dynamic-arrays` (`elyses-enchantments`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
 
 ## Decisions
 

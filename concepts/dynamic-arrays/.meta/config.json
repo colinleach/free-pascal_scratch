@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal dynamic array can change its length with SetLength, Insert and Delete; it is indexed from 0, and assigning it to another variable shares it rather than copying it.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

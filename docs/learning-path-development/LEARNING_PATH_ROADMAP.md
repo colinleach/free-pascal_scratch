@@ -103,7 +103,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`): total and query a week of daily bird counts.
 - **Note**: Decide when writing it how a task that returns a week of counts is tested, since `TapAssertTrue` compares only dynamic arrays; the student's function may return a dynamic array, if `dynamic-arrays` is not needed to build one.
 
-### `dynamic-arrays`
+### `dynamic-arrays` ✅
 
 - **Prerequisites**: `arrays`
 - **Teaches**: `array of T` types, `SetLength`, `Length`, `High` on an empty array, array constructors such as `[1, 2, 3]`, `Copy`, `Insert`, `Delete` and `Concat`, and dynamic arrays being shared on assignment.

@@ -140,6 +140,18 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "65612451-bbbc-42a6-a0f0-859825f9f13b",
+        "concepts": [
+          "dynamic-arrays"
+        ],
+        "prerequisites": [
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1008,6 +1020,11 @@
       "uuid": "b803eb5b-17a0-492c-8761-b2995e6131d4",
       "slug": "arrays",
       "name": "Arrays"
+    },
+    {
+      "uuid": "8e062dd8-c8e2-4bd1-b5bf-48a3116fcf31",
+      "slug": "dynamic-arrays",
+      "name": "Dynamic Arrays"
     }
   ],
   "key_features": [

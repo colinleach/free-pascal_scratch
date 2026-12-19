@@ -43,6 +43,7 @@ loops --arrays--> arrays["bird-watcher"]
 style arrays fill:#0f0
 
 arrays --dynamic-arrays--> dynamic-arrays["elyses-enchantments"]
+style dynamic-arrays fill:#0f0
 
 arrays --procedures--> procedures["lasagna-master"]
 
