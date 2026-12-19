@@ -116,7 +116,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe; Go's two return values become `out` parameters, and adding the secret ingredient changes a `var` parameter.
 - **Note**: The default parameter of Go's `PreparationTime` is left to `default-parameters`.
 
-### `default-parameters`
+### `default-parameters` ✅
 
 - **Prerequisites**: `procedures`
 - **Teaches**: Default values for parameters, the rule that they come last, and calling a routine with some of them left out.

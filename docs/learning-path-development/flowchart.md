@@ -49,6 +49,7 @@ arrays --procedures--> procedures["lasagna-master"]
 style procedures fill:#0f0
 
 procedures --default-parameters--> default-parameters["lillys-lasagna-leftovers"]
+style default-parameters fill:#0f0
 
 case-statements --enums--> enums["logs-logs-logs"]
 

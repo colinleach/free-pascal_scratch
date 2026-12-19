@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "LillysLasagnaLeftovers.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "common-lisp/lillys-lasagna-leftovers"
+  ],
+  "blurb": "Learn about default parameters by helping Lilly the alien cook lasagna and share the leftovers."
+}

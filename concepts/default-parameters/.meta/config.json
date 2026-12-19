@@ -1,0 +1,7 @@
+{
+  "blurb": "In Free Pascal, a const or value parameter can have a default value, so that a call can leave the argument out; parameters with defaults come last, and arguments can be left out only from the end.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
