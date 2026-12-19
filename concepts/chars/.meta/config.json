@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal Char holds a single one-byte character; a string's characters are Chars, Ord and Chr convert between characters and their codes, and characters compare by their codes.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -115,6 +115,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "23c17845-d820-4160-8c51-9841c755dda0",
+        "concepts": [
+          "chars"
+        ],
+        "prerequisites": [
+          "strings",
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -973,6 +986,11 @@
       "uuid": "5b3ed5fb-f0f5-4d59-b50d-38b0c95f8ca2",
       "slug": "case-statements",
       "name": "Case Statements"
+    },
+    {
+      "uuid": "9cf8eefb-0621-4e75-bb32-5be2dc3e6599",
+      "slug": "chars",
+      "name": "Chars"
     }
   ],
   "key_features": [

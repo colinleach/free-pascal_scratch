@@ -89,7 +89,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `case ... of` on integers, with single values, lists and ranges such as `2..10`, `else`, and Free Pascal's `case` on strings.
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
 
-### `chars`
+### `chars` ✅
 
 - **Prerequisites**: `strings`, `loops`
 - **Teaches**: The `Char` type, character literals and `#` codes such as `#9`, a string's characters, `Ord` and `Chr`, comparing characters, `UpCase`, building a string a character at a time, and `for ... in` over a string.

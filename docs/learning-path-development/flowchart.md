@@ -37,6 +37,7 @@ style case-statements fill:#0f0
 
 strings --chars--> chars["squeaky-clean"]
 loops --chars--> chars["squeaky-clean"]
+style chars fill:#0f0
 
 loops --arrays--> arrays["bird-watcher"]
 
