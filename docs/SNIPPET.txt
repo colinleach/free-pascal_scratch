@@ -1,0 +1,4 @@
+program greetings;
+begin
+    writeln('Hi Free Pascal!');
+end.

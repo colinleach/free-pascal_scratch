@@ -1,0 +1,12 @@
+*.swp
+.DS_Store
+bin/configlet
+bin/configlet.exe
+
+# lazarus session files
+*.lps
+
+# compile results
+
+# build directory
+build
