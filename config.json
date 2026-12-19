@@ -33,6 +33,18 @@
     ]
   },
   "exercises": {
+    "concept": [
+      {
+        "slug": "lasagna",
+        "name": "Lasagna",
+        "uuid": "cb9801cb-e9a6-4b6e-ae85-110670d07e9c",
+        "concepts": [
+          "basics"
+        ],
+        "prerequisites": [],
+        "status": "wip"
+      }
+    ],
     "practice": [
       {
         "slug": "hello-world",
@@ -854,6 +866,13 @@
       }
     ]
   },
+  "concepts": [
+    {
+      "uuid": "adaacdbc-76ea-4adb-a711-d4b5a4f5ab65",
+      "slug": "basics",
+      "name": "Basics"
+    }
+  ],
   "key_features": [
     {
       "title": "Multitasking",

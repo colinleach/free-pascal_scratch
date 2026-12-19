@@ -42,7 +42,7 @@ Sorting (the run-time library has no simple sort for arrays), JSON, file input a
 
 A ✅ marks a concept whose docs and exercise both exist, or whose docs exist for a docs-only concept.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: Units, with `interface`, `implementation` and the `{$mode ObjFPC}{$H+}` line, functions with typed parameters and a result type, `const` parameters, assigning to `result`, `begin ... end` blocks and semicolons, the `integer` type, local `var` sections, `const` declarations, `:=`, `+`, `-` and `*`, calling a function, `//` and `{ }` comments, and naming conventions (PascalCase, ignoring case).

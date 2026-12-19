@@ -75,7 +75,7 @@ Every unit starts with `{$mode ObjFPC}{$H+}`: Object Pascal mode, in which `inte
 The Makefile compiles with `fpc -l- -v0 -g -gl -Sa -Cr -Sehnw`, and these flags shape every exercise:
 
 - `-Sehnw` turns **hints, notes and warnings into errors**.
-  An unused variable, unused parameter, unit in `uses` that is not used, or a function whose result is never set, stops the compile, and so fails every test.
+  An unused variable, unused parameter, constant in an `implementation` section that is not used, unit in `uses` that is not used, or a function whose result is never set, stops the compile, and so fails every test.
   The exemplar, the stub and the tests must all compile with none of them.
 - `-Cr` turns on range checks: an array index out of bounds, or a value too big for its variable (such as `2147483647 + 1` stored in an `integer`), raises `ERangeError`.
   Arithmetic in `Int64` is not checked: `High(Int64) + 1` wraps round to `Low(Int64)`.

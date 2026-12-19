@@ -8,7 +8,7 @@ It was started on 2026-12-19.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
-- There are no concepts or concept exercises yet.
+- `basics` and its exercise `lasagna` are written, with `"status": "wip"`; the rest of the roadmap is still to do.
 
 ## Decisions
 
@@ -21,7 +21,7 @@ It was started on 2026-12-19.
 
 ## The test runner
 
-Read from `exercism/free-pascal-test-runner` on GitHub on 2026-12-19 (`Dockerfile`, `bin/run.sh` and `bin/results-generator.sh`), not yet run in Docker:
+Read from `exercism/free-pascal-test-runner` on GitHub on 2026-12-19 (`Dockerfile`, `bin/run.sh` and `bin/results-generator.sh`), and run in Docker the same day on `lasagna`, on copies, never on the repository:
 
 - The image is Alpine with `fpc` 3.2.2 from edge/testing; it precompiles `lib/` when the solution's copies match its own.
 - It runs `make test=all`, parses the TAP output with `tap-parser`, and writes `results.json` version 3, with a result per test and each test's code, but no `task_id`.
@@ -29,6 +29,8 @@ Read from `exercism/free-pascal-test-runner` on GitHub on 2026-12-19 (`Dockerfil
 - `Please implement your solution.` becomes a single error, with that message.
 - A compile error is reported as an `error`, with the compiler's output as its message.
 - A test's output is shown, cut to about 450 bytes if it is over 500.
+- `bin/verify-exercises-in-docker lasagna` passes with the exemplar.
+  With the stub, `results.json` holds two tests: task 1's, named `expected bake time is 60 minutes`, failing with `GOT:-1` and `EXPECT:60` and its code, then the `Please implement your solution.` error, with no code.
 
 ## Deferred work
 
