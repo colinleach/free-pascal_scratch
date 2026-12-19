@@ -1,39 +1,58 @@
-# Exercism Free Pascal Track
+# Free Pascal track scratch fork
 
-Exercism exercises in Free Pascal.
+A private hard fork of [exercism/free-pascal][upstream], the Exercism track for [Free Pascal][fpc], used to develop a concept syllabus.
+Upstream has 102 practice exercises, but no concepts or concept exercises.
 
-## Testing
+Work goes directly on `main`.
+There are no pull requests and no CI here.
 
-To test the exercises, run `./bin/verify-exercises`.
-This command will iterate over all exercises and check to see if their exemplar/example implementation passes all the tests.
+## Layout
 
-### Track linting
+- `exercises/practice/`: the practice exercises, as upstream.
+- `concepts/` and `exercises/concept/`: the concept syllabus, as it is written.
+- `shared/`: the `Makefile`, `test.pas` and `lib/` that every exercise has a copy of; `bin/sync-shared.sh` copies them.
+- `docs/learning-path-development/`: the syllabus plan, `LEARNING_PATH_ROADMAP.md`, the concept tree generated from it, and `STATUS.md`.
+- `.claude/skills/`: Claude Code skills for designing the syllabus, and for writing and reviewing concepts and concept exercises.
+- `CLAUDE.md`: how the track and its tooling work, and the house style for docs.
 
-[`configlet`](https://exercism.org/docs/building/configlet) is an Exercism-wide tool for working with tracks. You can download it by running:
+## Setup
+
+Install Free Pascal 3.2.2 and `make`, by following the [installation guide][install].
+The test runner uses `fpc` 3.2.2.
+
+## Verifying exercises
+
+Check that every practice exercise's stub stops as expected, and that its example solution passes, or only those of one exercise:
 
 ```shell
-$ ./bin/fetch-configlet
+bin/verify-exercises
+bin/verify-exercises leap
 ```
 
-Run its [`lint` command](https://exercism.org/docs/building/configlet/lint) to verify if all exercises have all the necessary files and if config files are correct:
+To run the tests in a copy of an exercise, run `make test=all` in it; `make` alone runs only the first test.
+
+Run Exercism's linter on the track:
 
 ```shell
-$ ./bin/configlet lint
-
-The lint command is under development.
-Please re-run this command regularly to see if your track passes the latest linting rules.
-
-Basic linting finished successfully:
-- config.json exists and is valid JSON
-- config.json has these valid fields:
-    language, slug, active, blurb, version, status, online_editor, key_features, tags
-- Every concept has the required .md files
-- Every concept has a valid links.json file
-- Every concept has a valid .meta/config.json file
-- Every concept exercise has the required .md files
-- Every concept exercise has a valid .meta/config.json file
-- Every practice exercise has the required .md files
-- Every practice exercise has a valid .meta/config.json file
-- Required track docs are present
-- Required shared exercise docs are present
+bin/fetch-configlet
+bin/configlet lint
 ```
+
+After changing the prerequisites of concept exercises, also run `bin/check-prerequisites`.
+
+## Tests
+
+Tests use FPCUnit, with assertions from `lib/FPCUnitTestUtils.pas` and a TAP reporter:
+
+```pascal
+procedure LeapTest.year_divisible_by_400_is_leap_year;
+begin
+  TapAssertTrue(Self, 'year divisible by 400 is leap year', true, Leap.LeapYear(2000));
+end;
+```
+
+`TapAssertTrue` takes a description, then the expected value, then the actual one.
+
+[upstream]: https://github.com/exercism/free-pascal
+[fpc]: https://www.freepascal.org/
+[install]: https://wiki.freepascal.org/Installing_the_Free_Pascal_Compiler

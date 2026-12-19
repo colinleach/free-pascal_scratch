@@ -1,0 +1,36 @@
+# Status, decisions and deferred work
+
+This document records where the concept syllabus stands, what was decided outside the roadmap, and what is left to do.
+Like the roadmap, it is for maintainers, and is not shown on the Exercism website.
+It was started on 2026-12-19.
+
+## Where things stand
+
+- The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
+- There is no roadmap yet: the `syllabus-design` skill writes `LEARNING_PATH_ROADMAP.md` once the user agrees to a proposal.
+- There are no concepts or concept exercises yet.
+
+## Decisions
+
+- **Concept exercise files**: the stub is `<Pascal>.pas`, the tests `TestCases.pas`, and the exemplar `.meta/exemplar.pas`, as `files` in `config.json` says.
+  `files.exemplar` said `.meta/examplar.pas` upstream; it was corrected on 2026-12-19, before any concept exercise used it.
+- **Shared files**: concept exercises get their own copies of `shared/` (`Makefile`, `test.pas`, `lib/`), as practice exercises do; `bin/sync-shared.sh` was changed on 2026-12-19 to copy them into `exercises/concept/` too.
+- **Stubs**: concept stubs follow the practice stubs, raising `ENotImplemented.Create('Please implement your solution.')` in each routine.
+  The reporter stops the whole run at the first such exception, so a student sees the tests of the tasks they have done, then that message.
+  The alternative, a different message, would report every unwritten task as an error instead; revisit this if the first exercises show a need.
+
+## The test runner
+
+Read from `exercism/free-pascal-test-runner` on GitHub on 2026-12-19 (`Dockerfile`, `bin/run.sh` and `bin/results-generator.sh`), not yet run in Docker:
+
+- The image is Alpine with `fpc` 3.2.2 from edge/testing; it precompiles `lib/` when the solution's copies match its own.
+- It runs `make test=all`, parses the TAP output with `tap-parser`, and writes `results.json` version 3, with a result per test and each test's code, but no `task_id`.
+- A failing assertion is named by its description and reported as `GOT:` and `EXPECT:` lines; a passing test, or one that raised an exception, is named by its procedure.
+- `Please implement your solution.` becomes a single error, with that message.
+- A compile error is reported as an `error`, with the compiler's output as its message.
+- A test's output is shown, cut to about 450 bytes if it is over 500.
+
+## Deferred work
+
+- **Task ids**: the runner would need to give each test a `task_id`, for example from a `// Task N` comment in `TestCases.pas`, before the website can show tests under their tasks.
+- **Verifying concept exercises**: `bin/verify-exercises` covers only practice exercises; concept exercises are checked by hand, as the `add-concept-exercise` skill says, or with `bin/verify-exercises-in-docker`.

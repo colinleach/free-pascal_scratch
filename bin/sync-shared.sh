@@ -14,4 +14,4 @@ while read -r dest; do
         --checksum \
         --out-format='%i %n' \
         ../shared/ "$dest"
-done < <(find ../ -maxdepth 3 -type d -path '../exercises/practice/*')
+done < <(find ../ -maxdepth 3 -type d \( -path '../exercises/practice/*' -o -path '../exercises/concept/*' \))
