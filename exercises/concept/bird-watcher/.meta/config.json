@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "BirdWatcher.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "go/bird-watcher"
+  ],
+  "blurb": "Learn about arrays by keeping track of how many birds visit your garden."
+}

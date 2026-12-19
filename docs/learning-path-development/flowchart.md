@@ -40,6 +40,7 @@ loops --chars--> chars["squeaky-clean"]
 style chars fill:#0f0
 
 loops --arrays--> arrays["bird-watcher"]
+style arrays fill:#0f0
 
 arrays --dynamic-arrays--> dynamic-arrays["elyses-enchantments"]
 

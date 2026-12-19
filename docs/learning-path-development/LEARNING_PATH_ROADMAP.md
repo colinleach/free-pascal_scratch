@@ -96,7 +96,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character.
 - **Note**: ASCII only: Unicode strings and the `Character` unit are left to `about.md`.
 
-### `arrays`
+### `arrays` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: Static arrays with an index range, as in `array[1..7] of integer`, array types, indexing, `Low`, `High` and `Length`, open array parameters (`const a : array of integer`), `for ... in` over an array, and arrays being copied on assignment.

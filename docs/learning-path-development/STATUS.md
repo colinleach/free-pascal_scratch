@@ -8,7 +8,7 @@ It was started on 2026-12-19.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
-- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`) and `chars` (`squeaky-clean`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
+- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`) and `arrays` (`bird-watcher`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
 
 ## Decisions
 
@@ -31,6 +31,8 @@ Read from `exercism/free-pascal-test-runner` on GitHub on 2026-12-19 (`Dockerfil
 - A test's output is shown, cut to about 450 bytes if it is over 500.
 - `bin/verify-exercises-in-docker lasagna` passes with the exemplar.
   With the stub, `results.json` holds two tests: task 1's, named `expected bake time is 60 minutes`, failing with `GOT:-1` and `EXPECT:60` and its code, then the `Please implement your solution.` error, with no code.
+- Its `fpc` 3.2.2, like the local one, wrongly gives `Hint: Value parameter "a" is assigned but never used` for a `const` or value open array that a routine only indexes, never passing it to `Length`, `Low`, `High` or `for ... in`; with `-Sehnw` that is a compile error (checked in the image on 2026-12-19).
+  The `arrays` concept and `bird-watcher` explain it to students.
 
 ## Deferred work
 

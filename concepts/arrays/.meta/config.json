@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal static array holds a fixed number of values of one type, with an index range that is part of its type; open array parameters accept arrays of any length, indexed from 0.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
