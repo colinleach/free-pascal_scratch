@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal's case statement chooses what to do from the value of an ordinal expression or a string, with labels that are single values, lists or ranges, and an optional else part.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

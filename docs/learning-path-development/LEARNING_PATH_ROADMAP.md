@@ -83,7 +83,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `for ... to` and `for ... downto`, `while ... do`, `repeat ... until`, `break` and `continue`, `Inc` and `Dec`, and that a `for` loop's variable cannot be changed in the loop.
 - **Concept Exercise**: *Interest is Interesting* (`interest-is-interesting`, existing story, from `csharp/interest-is-interesting`, as on the Fortran track): compute interest, the balance after some years, and the years needed to reach a balance.
 
-### `case-statements`
+### `case-statements` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `case ... of` on integers, with single values, lists and ranges such as `2..10`, `else`, and Free Pascal's `case` on strings.

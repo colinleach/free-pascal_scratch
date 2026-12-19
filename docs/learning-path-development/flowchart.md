@@ -33,6 +33,7 @@ conditionals --loops--> loops["interest-is-interesting"]
 style loops fill:#0f0
 
 strings --case-statements--> case-statements["blackjack"]
+style case-statements fill:#0f0
 
 strings --chars--> chars["squeaky-clean"]
 loops --chars--> chars["squeaky-clean"]

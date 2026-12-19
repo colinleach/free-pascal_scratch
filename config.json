@@ -103,6 +103,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "blackjack",
+        "name": "Blackjack",
+        "uuid": "cfd74d89-90a6-4d28-a2f8-dc1ea87d5634",
+        "concepts": [
+          "case-statements"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -956,6 +968,11 @@
       "uuid": "3ea3ddec-2b5d-4f9f-b0a5-9df3bab4cdc8",
       "slug": "loops",
       "name": "Loops"
+    },
+    {
+      "uuid": "5b3ed5fb-f0f5-4d59-b50d-38b0c95f8ca2",
+      "slug": "case-statements",
+      "name": "Case Statements"
     }
   ],
   "key_features": [
