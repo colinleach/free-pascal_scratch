@@ -109,7 +109,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `array of T` types, `SetLength`, `Length`, `High` on an empty array, array constructors such as `[1, 2, 3]`, `Copy`, `Insert`, `Delete` and `Concat`, and dynamic arrays being shared on assignment.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `julia/elyses-enchantments`): manipulate a stack of cards held in a dynamic array.
 
-### `procedures`
+### `procedures` ✅
 
 - **Prerequisites**: `arrays`
 - **Teaches**: Procedures beside functions, `var`, `out` and `const` parameters, value parameters being copies, `exit` (with and without a value), and local routines declared inside a routine.

@@ -46,6 +46,7 @@ arrays --dynamic-arrays--> dynamic-arrays["elyses-enchantments"]
 style dynamic-arrays fill:#0f0
 
 arrays --procedures--> procedures["lasagna-master"]
+style procedures fill:#0f0
 
 procedures --default-parameters--> default-parameters["lillys-lasagna-leftovers"]
 

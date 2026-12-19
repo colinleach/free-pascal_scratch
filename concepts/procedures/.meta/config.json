@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal procedure is a routine that returns no value; var and out parameters let a routine change the caller's variables, and exit leaves a routine early.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -152,6 +152,18 @@
           "arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lasagna-master",
+        "name": "Lasagna Master",
+        "uuid": "3e519922-4b86-4c0d-9ffe-aef64bd3743b",
+        "concepts": [
+          "procedures"
+        ],
+        "prerequisites": [
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1025,6 +1037,11 @@
       "uuid": "8e062dd8-c8e2-4bd1-b5bf-48a3116fcf31",
       "slug": "dynamic-arrays",
       "name": "Dynamic Arrays"
+    },
+    {
+      "uuid": "fc29288f-fadd-47b6-9759-2d6d0cba57a0",
+      "slug": "procedures",
+      "name": "Procedures"
     }
   ],
   "key_features": [
