@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refch17.html",
+    "description": "Exceptions, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse119.html",
+    "description": "The try...except statement, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse120.html",
+    "description": "The try...finally statement, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/sysutils/exception.html",
+    "description": "The Exception class, in the Run-Time Library reference"
+  }
+]

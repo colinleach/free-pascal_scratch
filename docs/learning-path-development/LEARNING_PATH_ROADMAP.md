@@ -206,7 +206,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Election Day* (`election-day`, existing story, from `go/election-day`, as on the Fortran track): count votes through pointers.
 - **Note**: The user chose (2026-12-20) to add `strings` as a prerequisite, so that an election result holds the candidate's name and is shown as a string, as in Go.
 
-### `exceptions`
+### `exceptions` ✅
 
 - **Prerequisites**: `string-formatting`, `case-statements`
 - **Teaches**: `raise` with `Exception.Create` and `CreateFmt`, `try ... except`, `on E : EClass do`, `E.Message`, re-raising, `try ... finally`, the common classes from `SysUtils` (`EConvertError`, `EDivByZero`, `ERangeError`, `EArgumentException`), and declaring an exception class in one line.

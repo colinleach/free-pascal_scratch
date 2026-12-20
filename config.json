@@ -324,6 +324,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "calculator-conundrum",
+        "name": "Calculator Conundrum",
+        "uuid": "d6d3d576-d721-4ca0-96d7-14d89f8dca27",
+        "concepts": [
+          "exceptions"
+        ],
+        "prerequisites": [
+          "string-formatting",
+          "case-statements"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1267,6 +1280,11 @@
       "uuid": "81c3b614-17ff-45bf-9f57-829b556d6d0b",
       "slug": "pointers",
       "name": "Pointers"
+    },
+    {
+      "uuid": "c30407ac-0728-4b97-b4c1-6336985d8d5b",
+      "slug": "exceptions",
+      "name": "Exceptions"
     }
   ],
   "key_features": [
