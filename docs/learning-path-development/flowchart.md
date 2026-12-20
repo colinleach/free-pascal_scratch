@@ -88,6 +88,8 @@ conditionals --recursion--> recursion["pipers-pie"]
 style recursion fill:#0f0
 
 records --pointers--> pointers["election-day"]
+strings --pointers--> pointers["election-day"]
+style pointers fill:#0f0
 
 string-formatting --exceptions--> exceptions["calculator-conundrum"]
 case-statements --exceptions--> exceptions["calculator-conundrum"]

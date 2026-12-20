@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal pointer, of a type such as ^integer, holds the address of a value: @ takes an address, ^ dereferences it, and nil points nowhere. New creates a value on the heap and Dispose frees it, and using a pointer after Dispose is a dangling-pointer bug.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

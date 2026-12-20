@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse15.html",
+    "description": "Pointers, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://wiki.freepascal.org/Pointer",
+    "description": "Pointer, on the Free Pascal wiki"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/system/new.html",
+    "description": "New, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/system/dispose.html",
+    "description": "Dispose, in the Run-Time Library reference"
+  }
+]

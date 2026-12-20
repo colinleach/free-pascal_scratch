@@ -199,11 +199,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers mutual recursion with `forward`.
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `elm/pipers-pie`, as on the Fortran and Ballerina tracks): compute factorials, double factorials and an approximation of π.
 
-### `pointers`
+### `pointers` ✅
 
-- **Prerequisites**: `records`
+- **Prerequisites**: `records`, `strings`
 - **Teaches**: Typed pointers such as `^integer`, `@`, dereferencing with `^`, `nil`, `New` and `Dispose`, pointers to records, and the dangers of dangling pointers and leaks.
 - **Concept Exercise**: *Election Day* (`election-day`, existing story, from `go/election-day`, as on the Fortran track): count votes through pointers.
+- **Note**: The user chose (2026-12-20) to add `strings` as a prerequisite, so that an election result holds the candidate's name and is shown as a string, as in Go.
 
 ### `exceptions`
 
