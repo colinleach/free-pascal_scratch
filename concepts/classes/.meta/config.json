@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal class bundles fields with methods. Objects are made with a constructor, Create, and freed with Free, usually in try ... finally; private hides fields from other units, Self is the object a method works on, and class variables hold references, so assignment shares one object.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

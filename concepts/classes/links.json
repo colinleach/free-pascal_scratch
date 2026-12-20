@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refch6.html",
+    "description": "Classes, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse38.html",
+    "description": "Class instantiation, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse40.html",
+    "description": "Methods, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/system/tobject.free.html",
+    "description": "TObject.Free, in the Run-Time Library reference"
+  }
+]

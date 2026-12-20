@@ -213,11 +213,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Calculator Conundrum* (`calculator-conundrum`, existing story, from `csharp/calculator-conundrum`): calculate, raising exceptions for bad operations and handling division by zero.
 - **Note**: Tests check exception messages with a helper in `TestCases.pas`, as in `practice/hamming`.
 
-### `classes`
+### `classes` ✅
 
 - **Prerequisites**: `records`, `exceptions`
 - **Teaches**: Class types, fields, methods, `Self`, the constructor `Create` and destructor `Destroy`, `Free`, `try ... finally` around an object's life, `private` and `public`, class instances being references, and class variables.
 - **Concept Exercise**: *Ellen's Alien Game* (`ellens-alien-game`, existing story, from `cpp/ellens-alien-game`, as on the Fortran track): model aliens that can be hit and teleported.
+- **Note**: The user chose (2026-12-20) that the stub declares `TAlien` with every public method, but an empty `private` section: the student adds the fields, as on the Fortran track. Class variables stay in the docs only, so that the tests stay independent of each other.
 
 ### `properties`
 

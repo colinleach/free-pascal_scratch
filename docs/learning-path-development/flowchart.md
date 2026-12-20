@@ -97,6 +97,7 @@ style exceptions fill:#0f0
 
 records --classes--> classes["ellens-alien-game"]
 exceptions --classes--> classes["ellens-alien-game"]
+style classes fill:#0f0
 
 classes --properties--> properties["weighing-machine"]
 

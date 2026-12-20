@@ -337,6 +337,19 @@
           "case-statements"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "ellens-alien-game",
+        "name": "Ellen's Alien Game",
+        "uuid": "c14f27e7-ba6f-4e6e-9832-cf9e83df7b2a",
+        "concepts": [
+          "classes"
+        ],
+        "prerequisites": [
+          "records",
+          "exceptions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1285,6 +1298,11 @@
       "uuid": "c30407ac-0728-4b97-b4c1-6336985d8d5b",
       "slug": "exceptions",
       "name": "Exceptions"
+    },
+    {
+      "uuid": "258b55b7-d6d3-4aaf-a3e5-d51e18e08bc9",
+      "slug": "classes",
+      "name": "Classes"
     }
   ],
   "key_features": [
