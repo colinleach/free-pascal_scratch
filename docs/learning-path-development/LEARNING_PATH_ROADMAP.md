@@ -192,7 +192,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `and`, `or`, `xor` and `not` on integers, `shl` and `shr`, hexadecimal (`$FF`) and binary (`%1010`) literals, and masks.
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 
-### `recursion`
+### `recursion` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: Routines that call themselves, base cases, and stack depth.

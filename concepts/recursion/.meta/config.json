@@ -1,0 +1,7 @@
+{
+  "blurb": "A recursive Free Pascal routine calls itself, with a base case that answers directly and a recursive case that moves towards it. Every call uses stack space, and running out stops the program; forward declarations allow mutual recursion.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

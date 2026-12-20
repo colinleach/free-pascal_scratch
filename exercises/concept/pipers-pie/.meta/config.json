@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "PipersPie.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "elm/pipers-pie"
+  ],
+  "blurb": "Learn about recursion by helping Piper calculate pi for her perfectly circular pies."
+}

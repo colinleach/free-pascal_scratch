@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://wiki.freepascal.org/Recursion",
+    "description": "Free Pascal wiki: Recursion, from the Basic Pascal Tutorial"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse97.html",
+    "description": "Free Pascal Reference Guide: Forward declared functions"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Call_stack",
+    "description": "Wikipedia: Call stack"
+  }
+]

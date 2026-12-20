@@ -85,6 +85,7 @@ conditionals --bitwise-operations--> bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
 conditionals --recursion--> recursion["pipers-pie"]
+style recursion fill:#0f0
 
 records --pointers--> pointers["election-day"]
 
