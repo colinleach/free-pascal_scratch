@@ -159,7 +159,9 @@ def render(entries, nodes, kept):
         box = f'{c}["{entry["exercise"]}"]'
         for p in incoming[c] or ["start"]:
             src = 'start(("Start"))' if p == "start" else p
-            lines.append(f"{src} --{c}--> {box}")
+            # The label goes between pipes after the arrow, not in `--label-->`, where a label
+            # starting with "o" or "x" (`--overloading-->`) is read as a circle or cross arrow end.
+            lines.append(f"{src} -->|{c}| {box}")
         if entry["done"]:
             lines.append(f"style {c} fill:#0f0")
         lines.append("")

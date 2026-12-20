@@ -14,6 +14,7 @@ Never edit the flowchart by hand: change the roadmap, then regenerate.
 - Each concept with a concept exercise is a box, labelled with the exercise's slug.
   `basics` hangs from a `Start` circle.
 - Each arrow comes from a prerequisite concept's box, and is labelled with the concept that the box it points to teaches.
+  The script writes the label between pipes, `A -->|overloading| B`, not as `A --overloading--> B`: in the second form, Mermaid reads a label that starts with `o` or `x` as a circle or cross at the arrow's end.
 - A box is green when its roadmap entry has a ✅, and white while it is still planned.
 - Docs-only concepts ("Concept Exercise: None: docs only") have no box.
   Arrows from them are left out, since no exercise can list them as a prerequisite; the file's header names them.

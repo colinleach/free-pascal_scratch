@@ -14,109 +14,109 @@ Docs-only concepts have no exercise, so they don't appear, and arrows from them 
 ```mermaid
 graph TD
 
-start(("Start")) --basics--> basics["lasagna"]
+start(("Start")) -->|basics| basics["lasagna"]
 style basics fill:#0f0
 
-basics --booleans--> booleans["annalyns-infiltration"]
+basics -->|booleans| booleans["annalyns-infiltration"]
 style booleans fill:#0f0
 
-booleans --numbers--> numbers["currency-exchange"]
+booleans -->|numbers| numbers["currency-exchange"]
 style numbers fill:#0f0
 
-numbers --conditionals--> conditionals["cars-assemble"]
+numbers -->|conditionals| conditionals["cars-assemble"]
 style conditionals fill:#0f0
 
-conditionals --strings--> strings["log-levels"]
+conditionals -->|strings| strings["log-levels"]
 style strings fill:#0f0
 
-conditionals --loops--> loops["interest-is-interesting"]
+conditionals -->|loops| loops["interest-is-interesting"]
 style loops fill:#0f0
 
-strings --case-statements--> case-statements["blackjack"]
+strings -->|case-statements| case-statements["blackjack"]
 style case-statements fill:#0f0
 
-strings --chars--> chars["squeaky-clean"]
-loops --chars--> chars["squeaky-clean"]
+strings -->|chars| chars["squeaky-clean"]
+loops -->|chars| chars["squeaky-clean"]
 style chars fill:#0f0
 
-loops --arrays--> arrays["bird-watcher"]
+loops -->|arrays| arrays["bird-watcher"]
 style arrays fill:#0f0
 
-arrays --dynamic-arrays--> dynamic-arrays["elyses-enchantments"]
+arrays -->|dynamic-arrays| dynamic-arrays["elyses-enchantments"]
 style dynamic-arrays fill:#0f0
 
-arrays --procedures--> procedures["lasagna-master"]
+arrays -->|procedures| procedures["lasagna-master"]
 style procedures fill:#0f0
 
-procedures --default-parameters--> default-parameters["lillys-lasagna-leftovers"]
+procedures -->|default-parameters| default-parameters["lillys-lasagna-leftovers"]
 style default-parameters fill:#0f0
 
-case-statements --enums--> enums["logs-logs-logs"]
+case-statements -->|enums| enums["logs-logs-logs"]
 style enums fill:#0f0
 
-enums --sets--> sets["attack-of-the-trolls"]
+enums -->|sets| sets["attack-of-the-trolls"]
 style sets fill:#0f0
 
-procedures --records--> records["need-for-speed"]
+procedures -->|records| records["need-for-speed"]
 style records fill:#0f0
 
-records --overloading--> overloading["wizards-and-warriors-2"]
-enums --overloading--> overloading["wizards-and-warriors-2"]
-default-parameters --overloading--> overloading["wizards-and-warriors-2"]
+records -->|overloading| overloading["wizards-and-warriors-2"]
+enums -->|overloading| overloading["wizards-and-warriors-2"]
+default-parameters -->|overloading| overloading["wizards-and-warriors-2"]
 style overloading fill:#0f0
 
-overloading --operator-overloading--> operator-overloading["hyperia-forex"]
+overloading -->|operator-overloading| operator-overloading["hyperia-forex"]
 style operator-overloading fill:#0f0
 
-strings --string-formatting--> string-formatting["party-robot"]
+strings -->|string-formatting| string-formatting["party-robot"]
 style string-formatting fill:#0f0
 
-dynamic-arrays --multi-dimensional-arrays--> multi-dimensional-arrays["exercism-matrix"]
+dynamic-arrays -->|multi-dimensional-arrays| multi-dimensional-arrays["exercism-matrix"]
 style multi-dimensional-arrays fill:#0f0
 
-multi-dimensional-arrays --procedural-types--> procedural-types["cheese-club"]
-procedures --procedural-types--> procedural-types["cheese-club"]
+multi-dimensional-arrays -->|procedural-types| procedural-types["cheese-club"]
+procedures -->|procedural-types| procedural-types["cheese-club"]
 style procedural-types fill:#0f0
 
-strings --integer-types--> integer-types["hyperinflation-hits-hyperia"]
+strings -->|integer-types| integer-types["hyperinflation-hits-hyperia"]
 style integer-types fill:#0f0
 
-conditionals --bitwise-operations--> bitwise-operations["secrets"]
+conditionals -->|bitwise-operations| bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
-conditionals --recursion--> recursion["pipers-pie"]
+conditionals -->|recursion| recursion["pipers-pie"]
 style recursion fill:#0f0
 
-records --pointers--> pointers["election-day"]
-strings --pointers--> pointers["election-day"]
+records -->|pointers| pointers["election-day"]
+strings -->|pointers| pointers["election-day"]
 style pointers fill:#0f0
 
-string-formatting --exceptions--> exceptions["calculator-conundrum"]
-case-statements --exceptions--> exceptions["calculator-conundrum"]
+string-formatting -->|exceptions| exceptions["calculator-conundrum"]
+case-statements -->|exceptions| exceptions["calculator-conundrum"]
 style exceptions fill:#0f0
 
-records --classes--> classes["ellens-alien-game"]
-exceptions --classes--> classes["ellens-alien-game"]
+records -->|classes| classes["ellens-alien-game"]
+exceptions -->|classes| classes["ellens-alien-game"]
 style classes fill:#0f0
 
-classes --properties--> properties["weighing-machine"]
+classes -->|properties| properties["weighing-machine"]
 style properties fill:#0f0
 
-classes --inheritance--> inheritance["wizards-and-warriors"]
+classes -->|inheritance| inheritance["wizards-and-warriors"]
 style inheritance fill:#0f0
 
-classes --dictionaries--> dictionaries["gross-store"]
+classes -->|dictionaries| dictionaries["gross-store"]
 style dictionaries fill:#0f0
 
-dictionaries --generics--> generics["treasure-chest"]
+dictionaries -->|generics| generics["treasure-chest"]
 style generics fill:#0f0
 
-classes --regular-expressions--> regular-expressions["regular-chatbot"]
+classes -->|regular-expressions| regular-expressions["regular-chatbot"]
 style regular-expressions fill:#0f0
 
-string-formatting --randomness--> randomness["captains-log"]
+string-formatting -->|randomness| randomness["captains-log"]
 style randomness fill:#0f0
 
-exceptions --dates-times--> dates-times["booking-up-for-beauty"]
+exceptions -->|dates-times| dates-times["booking-up-for-beauty"]
 style dates-times fill:#0f0
 ```
