@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/classes/tstringlist.html",
+    "description": "TStringList, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/classes/tstrings.html",
+    "description": "TStrings, the class TStringList descends from, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://wiki.freepascal.org/TStringList-TStrings_Tutorial",
+    "description": "TStringList and TStrings tutorial, on the Free Pascal wiki"
+  }
+]

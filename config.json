@@ -1428,6 +1428,11 @@
       "uuid": "86621baa-b216-4776-b447-448b847a6ca0",
       "slug": "dates-times",
       "name": "Dates and Times"
+    },
+    {
+      "uuid": "36fb3775-cfbb-497e-8f37-65645b5644fe",
+      "slug": "string-lists",
+      "name": "String Lists"
     }
   ],
   "key_features": [

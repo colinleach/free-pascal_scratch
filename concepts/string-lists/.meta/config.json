@@ -1,0 +1,7 @@
+{
+  "blurb": "TStringList, from the Classes unit, is a list of strings that grows as strings are added, and can sort and search them, split and join them with DelimitedText and Text, and look up name=value pairs with Values.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

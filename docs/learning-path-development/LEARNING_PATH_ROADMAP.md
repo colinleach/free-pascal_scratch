@@ -276,7 +276,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`, adapted as on the Ballerina track): parse, check and describe appointment dates.
 - **Note**: In a pattern, `/` stands for the date separator (`-` by default), so task 1 reads `2023-07-25 13:45:00` rather than Julia's `07/25/2023 13:45:00`; the docs explain the slash. Unquoted letters in a `FormatDateTime` pattern raise `EConvertError`.
 
-### `string-lists`
+### `string-lists` ✅
 
 - **Prerequisites**: `dynamic-arrays`, `classes`
 - **Teaches**: `TStringList` from `Classes`, `Add`, `Count`, indexing, `Sort`, `IndexOf`, `Delimiter` and `DelimitedText`, `Text`, and name–value pairs.
