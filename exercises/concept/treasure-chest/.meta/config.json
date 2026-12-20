@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "TreasureChest.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "elm/treasure-chest"
+  ],
+  "blurb": "Learn about generics by keeping a treasure of any type behind a password."
+}

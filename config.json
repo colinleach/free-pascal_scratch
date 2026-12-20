@@ -386,6 +386,18 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "treasure-chest",
+        "name": "Treasure Chest",
+        "uuid": "6f2603cc-0050-4a3a-b39c-524d1f45e4b3",
+        "concepts": [
+          "generics"
+        ],
+        "prerequisites": [
+          "dictionaries"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1359,6 +1371,11 @@
       "uuid": "47c712a9-a2db-4194-afbe-ea332b77b447",
       "slug": "dictionaries",
       "name": "Dictionaries"
+    },
+    {
+      "uuid": "0d47d473-2f1f-4dc6-9ee8-5fe9bc629bc3",
+      "slug": "generics",
+      "name": "Generics"
     }
   ],
   "key_features": [

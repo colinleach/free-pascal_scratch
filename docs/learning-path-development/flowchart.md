@@ -109,6 +109,7 @@ classes --dictionaries--> dictionaries["gross-store"]
 style dictionaries fill:#0f0
 
 dictionaries --generics--> generics["treasure-chest"]
+style generics fill:#0f0
 
 classes --regular-expressions--> regular-expressions["regular-chatbot"]
 

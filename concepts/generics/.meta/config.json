@@ -1,0 +1,7 @@
+{
+  "blurb": "Generic classes, records and routines in Free Pascal take type parameters, declared with generic and filled in with specialize. Default(T) gives any type's default value, constraints limit the types allowed, and Generics.Collections provides TList and other generic collections.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

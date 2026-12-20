@@ -248,11 +248,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`): track units and a customer's bill in dictionaries.
 - **Note**: A unit that specializes `TDictionary` needs `{$warn 4046 off}{$warn 5024 off}{$warn 5062 off}{$warn 5071 off}{$warn 6058 off}`, since `Generics.Collections` in 3.2.2 gives those messages about its own code, and the track's settings make them errors; the stub has the line, with a comment, and declares `TQuantities`, which the tests use. The `generics` concept will need the same line.
 
-### `generics`
+### `generics` ✅
 
 - **Prerequisites**: `dictionaries`
-- **Teaches**: Declaring a `generic` class and routine with type parameters, `specialize`, and `TList` from `Generics.Collections`.
+- **Teaches**: Declaring a `generic` class and routine with type parameters, `specialize`, `Default(T)`, and `TList` from `Generics.Collections`.
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `elm/treasure-chest`): keep a treasure of any type behind a password.
+- **Note**: The stub declares the generic class and its methods, and the student writes the fields and the methods; generic routines and constraints are in the docs only. In `TestCases.pas`, the `{$warn}` line comes after the `uses` clauses, since loading `FPCUnitTestUtils` resets it.
 
 ### `regular-expressions`
 
