@@ -234,7 +234,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Wizards and Warriors* (`wizards-and-warriors`, existing story, from `csharp/wizards-and-warriors`, as on the Fortran track): model two kinds of character; C#'s tasks 3 and 4 are merged, as on the Fortran track.
 - **Note**: The user chose (2026-12-20) that the stub declares the three classes with every method except `TWizard`'s override of `Vulnerable`, which the student adds, and that it wraps `TWizard.DamagePoints` in `{$push}{$warn 5024 off}` ... `{$pop}`, since that override cannot use its `target` parameter, and the hint `Parameter "target" not used` is a compile error with the track's settings.
 
-### `interfaces`
+### `interfaces` ✅
 
 - **Prerequisites**: `inheritance`
 - **Teaches**: Interface types, classes that implement them, `{$interfaces COM}` reference counting beside `{$interfaces CORBA}`, and `TInterfacedObject`.

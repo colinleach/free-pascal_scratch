@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refch7.html",
+    "description": "Interfaces, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse51.html",
+    "description": "Reference counting of interfaces, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse50.html",
+    "description": "CORBA and other interfaces, in the Free Pascal Reference Guide"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/system/tinterfacedobject.html",
+    "description": "TInterfacedObject, in the Run-Time Library reference"
+  }
+]
