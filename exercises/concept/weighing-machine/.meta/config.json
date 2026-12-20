@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "WeighingMachine.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "csharp/weighing-machine"
+  ],
+  "blurb": "Learn about properties by modelling a weighing machine."
+}

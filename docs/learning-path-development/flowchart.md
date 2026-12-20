@@ -100,6 +100,7 @@ exceptions --classes--> classes["ellens-alien-game"]
 style classes fill:#0f0
 
 classes --properties--> properties["weighing-machine"]
+style properties fill:#0f0
 
 classes --inheritance--> inheritance["wizards-and-warriors"]
 

@@ -220,11 +220,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Ellen's Alien Game* (`ellens-alien-game`, existing story, from `cpp/ellens-alien-game`, as on the Fortran track): model aliens that can be hit and teleported.
 - **Note**: The user chose (2026-12-20) that the stub declares `TAlien` with every public method, but an empty `private` section: the student adds the fields, as on the Fortran track. Class variables stay in the docs only, so that the tests stay independent of each other.
 
-### `properties`
+### `properties` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: `property` with `read` and `write`, through a field or a method, read-only properties, and checking a value in a setter.
-- **Concept Exercise**: *Weighing Machine* (`weighing-machine`, existing story, from `csharp/weighing-machine`): model a weighing machine with a precision, a weight that cannot be negative, and units.
+- **Concept Exercise**: *Weighing Machine* (`weighing-machine`, existing story, from `csharp/weighing-machine`): model a weighing machine with a precision, a weight that cannot be negative, a tare adjustment, and a displayed weight; C#'s six tasks become four, so that the exercise stays accretive.
+- **Note**: The user chose (2026-12-20) that the stub declares `TWeighingMachine` with its constructor, every property, and a getter or setter behind each one, but an empty `private` section: the student adds the fields, and may change a property to use a field directly.
 
 ### `inheritance`
 

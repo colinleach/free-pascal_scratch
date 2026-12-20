@@ -350,6 +350,18 @@
           "exceptions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "weighing-machine",
+        "name": "Weighing Machine",
+        "uuid": "7a83500a-9af7-436b-b12f-aa7374e88d1d",
+        "concepts": [
+          "properties"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1303,6 +1315,11 @@
       "uuid": "258b55b7-d6d3-4aaf-a3e5-d51e18e08bc9",
       "slug": "classes",
       "name": "Classes"
+    },
+    {
+      "uuid": "45eefa39-4619-4e74-9800-7f9f3e365cad",
+      "slug": "properties",
+      "name": "Properties"
     }
   ],
   "key_features": [

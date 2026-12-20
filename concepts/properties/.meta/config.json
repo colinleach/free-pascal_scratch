@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal property is used like a field, but reads and writes through a field or a method that the class chooses. A property without write is read-only, a setter can check a value before storing it, and a getter can compute a value; default does not set a starting value.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
