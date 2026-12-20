@@ -1,0 +1,7 @@
+{
+  "blurb": "TDictionary, from the Generics.Collections unit, maps keys to values. Specialize it for the key and value types, then Add, AddOrSetValue, Remove, ContainsKey and TryGetValue; loop over Keys, Values or pairs in no fixed order, and Free it when done.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

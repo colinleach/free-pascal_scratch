@@ -106,6 +106,7 @@ classes --inheritance--> inheritance["wizards-and-warriors"]
 style inheritance fill:#0f0
 
 classes --dictionaries--> dictionaries["gross-store"]
+style dictionaries fill:#0f0
 
 dictionaries --generics--> generics["treasure-chest"]
 

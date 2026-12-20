@@ -374,6 +374,18 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "gross-store",
+        "name": "Gross Store",
+        "uuid": "1b78ef95-9244-43c4-98a7-44db43ddb586",
+        "concepts": [
+          "dictionaries"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1342,6 +1354,11 @@
       "uuid": "b0999c0a-85bd-4632-b80e-b64515e2172d",
       "slug": "interfaces",
       "name": "Interfaces"
+    },
+    {
+      "uuid": "47c712a9-a2db-4194-afbe-ea332b77b447",
+      "slug": "dictionaries",
+      "name": "Dictionaries"
     }
   ],
   "key_features": [

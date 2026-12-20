@@ -29,9 +29,10 @@ It is planned and built with Claude Code skills: `syllabus-design` writes and up
   No overloads are added to `shared/lib/`, which every exercise shares and the test runner precompiles.
 - **`interfaces` (decided, 2026-12-19)**: docs only.
   Interfaces are reference-counted by default in ObjFPC mode (`{$interfaces COM}`), which frees objects behind the student's back, and that is hard to teach well in one exercise.
-- **Concepts that teach a library (pending, 2026-12-19)**: `dictionaries` (`Generics.Collections`), `generics` (which uses it), `regular-expressions` (`RegExpr`), `dates-times` (`SysUtils` and `DateUtils`) and the docs-only `string-lists` (`Classes`) teach units rather than the language.
+- **Concepts that teach a library (decided for `Generics.Collections`, 2026-12-20; the rest pending)**: `dictionaries` (`Generics.Collections`), `generics` (which uses it), `regular-expressions` (`RegExpr`), `dates-times` (`SysUtils` and `DateUtils`) and the docs-only `string-lists` (`Classes`) teach units rather than the language.
   The test runner's image installs Alpine's `fpc` 3.2.2 package, whose file list (checked on 2026-12-19) includes `generics.collections.ppu`, `regexpr.ppu`, `dateutils.ppu`, `classes.ppu` and `fpjson.ppu`, and practice exercises such as `etl` already use `Generics.Collections`.
   The user is checking the test runner before deciding whether these concepts stay.
+  On 2026-12-20 the user chose to keep `dictionaries` and `generics`, which use `Generics.Collections`, as the practice exercises `etl`, `dnd-character` and `relative-distance` already do.
 - **Types in stubs (to decide per exercise)**: a test that builds a record, or calls a method, does not compile unless the stub already declares the type.
   But writing the type is much of what `records`, `classes`, `properties` and `inheritance` teach.
   Record each exercise's choice in its **Note** below and its `.meta/design.md`, as the Ballerina and Fortran tracks did.
@@ -240,11 +241,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Interface types, classes that implement them, `{$interfaces COM}` reference counting beside `{$interfaces CORBA}`, and `TInterfacedObject`.
 - **Concept Exercise**: None: docs only
 
-### `dictionaries`
+### `dictionaries` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: `TDictionary` from `Generics.Collections`, `specialize`, `Add`, `AddOrSetValue`, `Remove`, `ContainsKey`, `TryGetValue`, `Count`, iterating over `Keys` and pairs, and freeing the dictionary.
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`): track units and a customer's bill in dictionaries.
+- **Note**: A unit that specializes `TDictionary` needs `{$warn 4046 off}{$warn 5024 off}{$warn 5062 off}{$warn 5071 off}{$warn 6058 off}`, since `Generics.Collections` in 3.2.2 gives those messages about its own code, and the track's settings make them errors; the stub has the line, with a comment, and declares `TQuantities`, which the tests use. The `generics` concept will need the same line.
 
 ### `generics`
 
