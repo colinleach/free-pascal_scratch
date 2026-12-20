@@ -1,0 +1,7 @@
+{
+  "blurb": "In Free Pascal, and, or, xor and not work bit by bit on integers, and shl and shr shift their bits; binary (%1010) and hexadecimal ($FF) literals make masks easy to read. shr fills with 0 bits, even for negative numbers.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -287,6 +287,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "1cca33b8-a473-4b6e-be93-fabcc43225c5",
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1215,6 +1227,11 @@
       "uuid": "859b07ab-b89c-4b63-848f-6e79ad00495e",
       "slug": "integer-types",
       "name": "Integer Types"
+    },
+    {
+      "uuid": "723e1109-cb3f-4385-beee-6a14bcd16c54",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [

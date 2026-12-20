@@ -186,7 +186,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Hyperinflation Hits Hyperia* (`hyperinflation-hits-hyperia`, existing story, from `csharp/hyperinflation-hits-hyperia`): show very large `Int64` and `QWord` amounts, detecting when they are too big, and choose the smallest signed type that holds an amount.
 - **Note**: The user chose (2026-12-20) to add `strings` as a prerequisite, replacing `conditionals`, which it implies, so that the results can be strings as in C#, and to replace C#'s `float` and `decimal` tasks with tasks on integer types.
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `and`, `or`, `xor` and `not` on integers, `shl` and `shr`, hexadecimal (`$FF`) and binary (`%1010`) literals, and masks.
