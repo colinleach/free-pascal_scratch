@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://regex.sorokin.engineer/regular_expressions/",
+    "description": "The pattern syntax of TRegExpr (for a newer version than Free Pascal 3.2.2's)"
+  },
+  {
+    "url": "https://wiki.freepascal.org/RegEx_packages",
+    "description": "Regular expression packages, on the Free Pascal wiki"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Regular_expression",
+    "description": "Regular expressions, on Wikipedia"
+  }
+]

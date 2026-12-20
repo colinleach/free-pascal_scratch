@@ -29,10 +29,10 @@ It is planned and built with Claude Code skills: `syllabus-design` writes and up
   No overloads are added to `shared/lib/`, which every exercise shares and the test runner precompiles.
 - **`interfaces` (decided, 2026-12-19)**: docs only.
   Interfaces are reference-counted by default in ObjFPC mode (`{$interfaces COM}`), which frees objects behind the student's back, and that is hard to teach well in one exercise.
-- **Concepts that teach a library (decided for `Generics.Collections`, 2026-12-20; the rest pending)**: `dictionaries` (`Generics.Collections`), `generics` (which uses it), `regular-expressions` (`RegExpr`), `dates-times` (`SysUtils` and `DateUtils`) and the docs-only `string-lists` (`Classes`) teach units rather than the language.
+- **Concepts that teach a library (decided, 2026-12-20)**: `dictionaries` (`Generics.Collections`), `generics` (which uses it), `regular-expressions` (`RegExpr`), `dates-times` (`SysUtils` and `DateUtils`) and the docs-only `string-lists` (`Classes`) teach units rather than the language.
   The test runner's image installs Alpine's `fpc` 3.2.2 package, whose file list (checked on 2026-12-19) includes `generics.collections.ppu`, `regexpr.ppu`, `dateutils.ppu`, `classes.ppu` and `fpjson.ppu`, and practice exercises such as `etl` already use `Generics.Collections`.
-  The user is checking the test runner before deciding whether these concepts stay.
   On 2026-12-20 the user chose to keep `dictionaries` and `generics`, which use `Generics.Collections`, as the practice exercises `etl`, `dnd-character` and `relative-distance` already do.
+  Later the same day the user chose to keep `regular-expressions`, `dates-times` and `string-lists` too.
 - **Types in stubs (to decide per exercise)**: a test that builds a record, or calls a method, does not compile unless the stub already declares the type.
   But writing the type is much of what `records`, `classes`, `properties` and `inheritance` teach.
   Record each exercise's choice in its **Note** below and its `.meta/design.md`, as the Ballerina and Fortran tracks did.
@@ -255,12 +255,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `elm/treasure-chest`): keep a treasure of any type behind a password.
 - **Note**: The stub declares the generic class and its methods, and the student writes the fields and the methods; generic routines and constraints are in the docs only. In `TestCases.pas`, the `{$warn}` line comes after the `uses` clauses, since loading `FPCUnitTestUtils` resets it.
 
-### `regular-expressions`
+### `regular-expressions` ✅
 
 - **Prerequisites**: `classes`
-- **Teaches**: `TRegExpr` from the `RegExpr` unit, `Exec` and `ExecNext`, `Match`, `Replace`, and the pattern syntax it supports.
+- **Teaches**: `ExecRegExpr` and `ReplaceRegExpr`, `TRegExpr` from the `RegExpr` unit, `Exec` and `ExecNext`, `Match`, `Replace`, and the pattern syntax it supports.
 - **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`): check commands and phone numbers, remove emojis, and extract links.
-- **Note**: Check each task against the `RegExpr` of Free Pascal 3.2.2, which lacks some features of other engines.
+- **Note**: The `RegExpr` of Free Pascal 3.2.2 has no named groups, lookahead or lookbehind, and `.` matches a newline by default. `GetLinks` returns the links joined by `', '`, since dynamic arrays are not up the chain.
 
 ### `randomness`
 

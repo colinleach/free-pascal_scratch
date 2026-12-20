@@ -112,6 +112,7 @@ dictionaries --generics--> generics["treasure-chest"]
 style generics fill:#0f0
 
 classes --regular-expressions--> regular-expressions["regular-chatbot"]
+style regular-expressions fill:#0f0
 
 string-formatting --randomness--> randomness["captains-log"]
 

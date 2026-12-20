@@ -398,6 +398,18 @@
           "dictionaries"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "regular-chatbot",
+        "name": "Regular Chatbot",
+        "uuid": "4bf2f8c8-d432-425e-ba31-b14bd34ebde5",
+        "concepts": [
+          "regular-expressions"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1376,6 +1388,11 @@
       "uuid": "0d47d473-2f1f-4dc6-9ee8-5fe9bc629bc3",
       "slug": "generics",
       "name": "Generics"
+    },
+    {
+      "uuid": "a3062bb1-be99-4de2-adb4-8073605761d4",
+      "slug": "regular-expressions",
+      "name": "Regular Expressions"
     }
   ],
   "key_features": [

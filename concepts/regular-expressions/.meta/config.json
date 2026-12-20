@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal's RegExpr unit provides regular expressions: patterns that check, find and replace parts of strings, with ExecRegExpr, ReplaceRegExpr, and the TRegExpr class, whose Exec and ExecNext go through the matches and their groups.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
