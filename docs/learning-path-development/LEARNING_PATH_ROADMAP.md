@@ -269,11 +269,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random planets, registry numbers and stardates.
 - **Note**: Arrays and `Char` are not up the chain, so the planet is a one-letter string, `RandomFrom` is in `about.md` only, and Julia's `pick_starships` became `ReplayStardate`, which practises `RandSeed`. `RandomFrom([2, 3, 5])` is ambiguous in 3.2.2; `about.md` explains the generic version.
 
-### `dates-times`
+### `dates-times` ✅
 
 - **Prerequisites**: `string-formatting`, `exceptions`
 - **Teaches**: `TDateTime` as a `double`, `EncodeDate` and `EncodeDateTime`, `DecodeDate`, `Now`, `FormatDateTime`, `ScanDateTime`, `DayOfWeek`, and date arithmetic from `DateUtils`.
 - **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`, adapted as on the Ballerina track): parse, check and describe appointment dates.
+- **Note**: In a pattern, `/` stands for the date separator (`-` by default), so task 1 reads `2023-07-25 13:45:00` rather than Julia's `07/25/2023 13:45:00`; the docs explain the slash. Unquoted letters in a `FormatDateTime` pattern raise `EConvertError`.
 
 ### `string-lists`
 

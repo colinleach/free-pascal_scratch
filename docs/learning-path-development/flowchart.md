@@ -118,4 +118,5 @@ string-formatting --randomness--> randomness["captains-log"]
 style randomness fill:#0f0
 
 exceptions --dates-times--> dates-times["booking-up-for-beauty"]
+style dates-times fill:#0f0
 ```

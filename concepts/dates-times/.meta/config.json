@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal keeps a date and time in a TDateTime, a double that counts days. SysUtils and DateUtils make, take apart, compare and shift them, format them with FormatDateTime, and read them from strings with ScanDateTime.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

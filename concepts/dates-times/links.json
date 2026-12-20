@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/sysutils/datetimeroutines.html",
+    "description": "Date and time routines of SysUtils, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/dateutils/index.html",
+    "description": "The DateUtils unit, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/sysutils/formatdatetime.html",
+    "description": "FormatDateTime and its pattern codes, in the Run-Time Library reference"
+  }
+]
