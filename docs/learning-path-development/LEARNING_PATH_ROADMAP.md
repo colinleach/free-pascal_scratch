@@ -262,11 +262,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`): check commands and phone numbers, remove emojis, and extract links.
 - **Note**: The `RegExpr` of Free Pascal 3.2.2 has no named groups, lookahead or lookbehind, and `.` matches a newline by default. `GetLinks` returns the links joined by `', '`, since dynamic arrays are not up the chain.
 
-### `randomness`
+### `randomness` ✅
 
 - **Prerequisites**: `string-formatting`
 - **Teaches**: `Random` with and without a limit, `Randomize`, `RandSeed`, and `RandomRange` and `RandomFrom` from `Math`.
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random planets, registry numbers and stardates.
+- **Note**: Arrays and `Char` are not up the chain, so the planet is a one-letter string, `RandomFrom` is in `about.md` only, and Julia's `pick_starships` became `ReplayStardate`, which practises `RandSeed`. `RandomFrom([2, 3, 5])` is ambiguous in 3.2.2; `about.md` explains the generic version.
 
 ### `dates-times`
 

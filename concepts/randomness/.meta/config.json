@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal's Random gives pseudorandom integers and reals from a generator whose seed is RandSeed; Randomize seeds it from the clock, and the Math unit adds RandomRange, RandomFrom and RandG.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

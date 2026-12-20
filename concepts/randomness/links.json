@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/system/random.html",
+    "description": "Random, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/system/randomize.html",
+    "description": "Randomize, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/rtl/math/randomrange.html",
+    "description": "RandomRange, in the Run-Time Library reference"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Pseudorandom_number_generator",
+    "description": "Pseudorandom number generators, on Wikipedia"
+  }
+]

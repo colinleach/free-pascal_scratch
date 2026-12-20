@@ -410,6 +410,18 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "13bbb43b-15e7-4171-962c-43afa5753e09",
+        "concepts": [
+          "randomness"
+        ],
+        "prerequisites": [
+          "string-formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1393,6 +1405,11 @@
       "uuid": "a3062bb1-be99-4de2-adb4-8073605761d4",
       "slug": "regular-expressions",
       "name": "Regular Expressions"
+    },
+    {
+      "uuid": "4ad8b2d5-c606-4267-9495-57a51b961c35",
+      "slug": "randomness",
+      "name": "Randomness"
     }
   ],
   "key_features": [
