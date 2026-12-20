@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal procedural type describes a kind of routine, so that routines, taken with @, can be stored in variables and passed as arguments, as in hand-written map and filter routines. Free Pascal 3.2.2 has no anonymous functions.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

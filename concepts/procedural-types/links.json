@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/ref/refse17.html",
+    "description": "Free Pascal Reference Guide: Procedural types"
+  },
+  {
+    "url": "https://www.freepascal.org/docs-html/3.2.2/prog/progsu105.html",
+    "description": "Free Pascal Programmer's Guide: $MODESWITCH, including nestedprocvars"
+  },
+  {
+    "url": "https://wiki.freepascal.org/FPC_New_Features_Trunk#Support_for_Function_References_and_Anonymous_Functions",
+    "description": "Free Pascal wiki: anonymous functions in the development version"
+  }
+]

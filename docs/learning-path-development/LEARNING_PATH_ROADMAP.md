@@ -171,12 +171,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Exercism Matrix* (`exercism-matrix`, existing story, from `julia/exercism-matrix`, as on the Fortran track): build and transform a pixel logo.
 - **Note**: `TapAssertTrue` compares `TIntArray2D` directly.
 
-### `procedural-types`
+### `procedural-types` ✅
 
-- **Prerequisites**: `dynamic-arrays`, `procedures`
+- **Prerequisites**: `multi-dimensional-arrays`, `procedures`
 - **Teaches**: Procedural types such as `function(x : integer) : integer`, taking a routine's address with `@`, passing routines as arguments, and writing map and filter by hand.
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`, adapted as on the Scheme and Ballerina tracks): classify customers and transform their ratings.
 - **Note**: Free Pascal 3.2.2 has no anonymous functions or closures; `about.md` says so, and mentions method pointers (`of object`).
+  `multi-dimensional-arrays` replaced `dynamic-arrays` as a prerequisite (decided 2026-12-20), since the customers are an array of arrays of ratings.
 
 ### `integer-types`
 

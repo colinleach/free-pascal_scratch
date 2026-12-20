@@ -74,8 +74,9 @@ style string-formatting fill:#0f0
 dynamic-arrays --multi-dimensional-arrays--> multi-dimensional-arrays["exercism-matrix"]
 style multi-dimensional-arrays fill:#0f0
 
-dynamic-arrays --procedural-types--> procedural-types["cheese-club"]
+multi-dimensional-arrays --procedural-types--> procedural-types["cheese-club"]
 procedures --procedural-types--> procedural-types["cheese-club"]
+style procedural-types fill:#0f0
 
 conditionals --integer-types--> integer-types["hyperinflation-hits-hyperia"]
 

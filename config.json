@@ -262,6 +262,19 @@
           "dynamic-arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "c61f0178-63d2-4db8-a509-c7c2769ed59a",
+        "concepts": [
+          "procedural-types"
+        ],
+        "prerequisites": [
+          "multi-dimensional-arrays",
+          "procedures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1180,6 +1193,11 @@
       "uuid": "9f0c3a1c-9a57-46ce-8618-2a5502c1ed61",
       "slug": "multi-dimensional-arrays",
       "name": "Multi-dimensional Arrays"
+    },
+    {
+      "uuid": "e1422695-7b65-468f-952c-f198326a31db",
+      "slug": "procedural-types",
+      "name": "Procedural Types"
     }
   ],
   "key_features": [
