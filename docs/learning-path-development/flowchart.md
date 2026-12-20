@@ -72,6 +72,7 @@ strings --string-formatting--> string-formatting["party-robot"]
 style string-formatting fill:#0f0
 
 dynamic-arrays --multi-dimensional-arrays--> multi-dimensional-arrays["exercism-matrix"]
+style multi-dimensional-arrays fill:#0f0
 
 dynamic-arrays --procedural-types--> procedural-types["cheese-club"]
 procedures --procedural-types--> procedural-types["cheese-club"]

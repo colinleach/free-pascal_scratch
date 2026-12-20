@@ -164,7 +164,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `Format` with `%s`, `%d`, `%f` and `%.2f`, widths and padding, `FloatToStr` and `FloatToStrF`, `Str` with width and precision, and `StringOfChar`.
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings, and write a line of the seating plan with `StringOfChar`.
 
-### `multi-dimensional-arrays`
+### `multi-dimensional-arrays` ✅
 
 - **Prerequisites**: `dynamic-arrays`
 - **Teaches**: Static arrays with two indexes, `array of array of T`, `SetLength` with two lengths, ragged arrays, and nested loops over rows and columns.

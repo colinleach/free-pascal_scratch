@@ -1,0 +1,7 @@
+{
+  "blurb": "A Free Pascal array can have two or more indexes: a static array with several index ranges, or a dynamic array of dynamic arrays, whose rows can differ in length. Nested loops visit every value, and Copy makes only a shallow copy.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

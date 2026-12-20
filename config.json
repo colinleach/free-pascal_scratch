@@ -250,6 +250,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "exercism-matrix",
+        "name": "Exercism Matrix",
+        "uuid": "dc527e87-44bc-46fc-a228-369badb2e655",
+        "concepts": [
+          "multi-dimensional-arrays"
+        ],
+        "prerequisites": [
+          "dynamic-arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1163,6 +1175,11 @@
       "uuid": "74f19bcf-452c-4598-83ea-c7948b03194a",
       "slug": "string-formatting",
       "name": "String Formatting"
+    },
+    {
+      "uuid": "9f0c3a1c-9a57-46ce-8618-2a5502c1ed61",
+      "slug": "multi-dimensional-arrays",
+      "name": "Multi-dimensional Arrays"
     }
   ],
   "key_features": [
