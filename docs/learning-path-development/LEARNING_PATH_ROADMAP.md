@@ -179,11 +179,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Free Pascal 3.2.2 has no anonymous functions or closures; `about.md` says so, and mentions method pointers (`of object`).
   `multi-dimensional-arrays` replaced `dynamic-arrays` as a prerequisite (decided 2026-12-20), since the customers are an array of arrays of ratings.
 
-### `integer-types`
+### `integer-types` ✅
 
-- **Prerequisites**: `conditionals`
+- **Prerequisites**: `strings`
 - **Teaches**: `Byte`, `ShortInt`, `Word`, `SmallInt`, `LongInt`, `Cardinal`, `Int64` and `QWord`, their ranges through `Low`, `High` and `SizeOf`, converting between them, `Int64` arithmetic wrapping round, and the range errors the track's flags raise.
-- **Concept Exercise**: *Hyperinflation Hits Hyperia* (`hyperinflation-hits-hyperia`, existing story, from `csharp/hyperinflation-hits-hyperia`, as on the Fortran track): show very large amounts, and detect when they are too big.
+- **Concept Exercise**: *Hyperinflation Hits Hyperia* (`hyperinflation-hits-hyperia`, existing story, from `csharp/hyperinflation-hits-hyperia`): show very large `Int64` and `QWord` amounts, detecting when they are too big, and choose the smallest signed type that holds an amount.
+- **Note**: The user chose (2026-12-20) to add `strings` as a prerequisite, replacing `conditionals`, which it implies, so that the results can be strings as in C#, and to replace C#'s `float` and `decimal` tasks with tasks on integer types.
 
 ### `bitwise-operations`
 

@@ -1,0 +1,7 @@
+{
+  "blurb": "Free Pascal has signed and unsigned integer types from 1 to 8 bytes, such as Byte, Word, Cardinal, Int64 and QWord. Low, High and SizeOf describe them; storing a value that does not fit raises ERangeError, but 64-bit arithmetic wraps round.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

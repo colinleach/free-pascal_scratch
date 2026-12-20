@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "HyperinflationHitsHyperia.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "csharp/hyperinflation-hits-hyperia"
+  ],
+  "blurb": "Learn about integer types by keeping track of Hyperia's runaway inflation."
+}
