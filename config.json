@@ -362,6 +362,18 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "wizards-and-warriors",
+        "name": "Wizards and Warriors",
+        "uuid": "b6de8f41-7029-4587-b4aa-28aa4e24ec64",
+        "concepts": [
+          "inheritance"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1320,6 +1332,11 @@
       "uuid": "45eefa39-4619-4e74-9800-7f9f3e365cad",
       "slug": "properties",
       "name": "Properties"
+    },
+    {
+      "uuid": "ffdc823e-fe2c-41bf-9a0d-4c23415c0070",
+      "slug": "inheritance",
+      "name": "Inheritance"
     }
   ],
   "key_features": [

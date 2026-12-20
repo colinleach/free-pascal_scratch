@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "WizardsAndWarriors.pas"
+    ],
+    "test": [
+      "TestCases.pas"
+    ],
+    "exemplar": [
+      ".meta/exemplar.pas"
+    ]
+  },
+  "forked_from": [
+    "csharp/wizards-and-warriors"
+  ],
+  "blurb": "Learn about inheritance by modelling the wizards and warriors of a role-playing game."
+}

@@ -103,6 +103,7 @@ classes --properties--> properties["weighing-machine"]
 style properties fill:#0f0
 
 classes --inheritance--> inheritance["wizards-and-warriors"]
+style inheritance fill:#0f0
 
 classes --dictionaries--> dictionaries["gross-store"]
 
