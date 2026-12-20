@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A private hard fork of the Exercism Free Pascal track, used for experimentation, mainly to develop a concept syllabus: the track has 102 practice exercises, and upstream has no concepts or concept exercises.
 Work goes directly on `main`; there is no PR workflow here, and no `.github/` (so no CI runs on push).
-The user reviews and commits: leave changes uncommitted unless asked, and never push.
+The user reviews and commits: leave changes uncommitted unless asked, and push only when asked.
 
 Related directories:
 

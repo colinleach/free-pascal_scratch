@@ -68,4 +68,4 @@ Stop, report what has been done so far, and ask the user, if:
    - **Checks**: each check that ran and its result, and any that could not run.
    - **Files changed**: all uncommitted, for the user to review.
 4. Stop.
-   Never commit or push: the user reviews and commits in GitKraken, then starts the next cycle.
+   Do not commit or push unless asked: the user usually reviews and commits in GitKraken, then starts the next cycle.
