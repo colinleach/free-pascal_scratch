@@ -73,4 +73,9 @@ Verdicts: ready unless noted. Suggestions and nits are in the per-batch reports 
 
 ## Decisions
 
-None recorded yet; the user has not said which findings to apply.
+On 2026-12-20 the user asked for the six Must Fix findings to be applied; they were committed as `afe4eda`.
+
+- `strings` became a prerequisite of `procedures`, in `config.json` (`lasagna-master`) and the roadmap, and the flowchart was regenerated. The alternative, rewriting the examples without strings, was not chosen.
+- The `shr`, `Dispose(nil)`, `FormatDateTime` and `generics` claims were corrected or removed in the concept docs, the `election-day` hints and the regenerated exercise introductions.
+- `"status": "wip"` was removed from all 33 exercises and `concept_exercises` was set to `true`.
+- Still open: the Suggestions and Nits, the icon requests, `STATUS.md`, the stale `docs/` files, and running `bin/verify-exercises-in-docker`. The user has not decided on these.
