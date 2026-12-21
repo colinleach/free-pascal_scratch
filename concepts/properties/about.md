@@ -4,7 +4,7 @@ A [*property*][ref-guide-properties] is a member of a class that is used like a 
 Behind each property is a field, a method, or both.
 Properties let a class keep its fields `private`, as the [Classes concept][concept-classes] recommends, without making every caller write `GetX` and `SetX` calls.
 
-Much of the run-time library is used through properties: `Count` and `Text` of a `TStringList`, and `Message` of an exception, from the [Exceptions concept][concept-exceptions], are all properties.
+Much of the run-time library is used through properties: `Count` and `Text` of a `TStringList`, from the [String Lists concept][concept-string-lists], and `Message` of an exception, from the [Exceptions concept][concept-exceptions], are all properties.
 
 ## Declaring a property
 
@@ -215,6 +215,7 @@ Delphi's properties work as Free Pascal's do.
 [concept-classes]: https://exercism.org/tracks/free-pascal/concepts/classes
 [concept-exceptions]: https://exercism.org/tracks/free-pascal/concepts/exceptions
 [concept-records]: https://exercism.org/tracks/free-pascal/concepts/records
+[concept-string-lists]: https://exercism.org/tracks/free-pascal/concepts/string-lists
 [ref-guide-array-properties]: https://www.freepascal.org/docs-html/3.2.2/ref/refsu35.html
 [ref-guide-class-properties]: https://www.freepascal.org/docs-html/3.2.2/ref/refse42.html
 [ref-guide-default-properties]: https://www.freepascal.org/docs-html/3.2.2/ref/refsu36.html

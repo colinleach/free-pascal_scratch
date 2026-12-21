@@ -56,6 +56,8 @@ CONCEPT_LINK = re.compile(r"^\[(concept-[^\]]+)\]:\s*https://exercism\.org/track
 # Add a pattern when a concept's exercise is written; for example:
 #     "exceptions": r"\braise\b|\btry\b|\bexcept\b",
 FEATURES = {
+    # concept: regular expression for a line of an exemplar that uses it
+    "strings": r"\bstring\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

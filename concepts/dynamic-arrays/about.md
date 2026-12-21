@@ -154,12 +154,19 @@ cards = cards // => true
 
 To compare values, check the lengths, then each value in a loop.
 
+## Lists of strings and dictionaries
+
+For a growing list of strings, with sorting and searching built in, see the [String Lists concept][concept-string-lists].
+If you would like to look values up by a key, as with a dictionary in Python or an object in JavaScript, the [Dictionaries concept][concept-dictionaries] comes later.
+
 ## Arrays of arrays
 
 The values of a dynamic array can themselves be arrays, as in `array of array of integer`.
 The [Multi-dimensional Arrays concept][concept-multi-dimensional-arrays] covers these.
 
 [concept-arrays]: https://exercism.org/tracks/free-pascal/concepts/arrays
+[concept-dictionaries]: https://exercism.org/tracks/free-pascal/concepts/dictionaries
 [concept-multi-dimensional-arrays]: https://exercism.org/tracks/free-pascal/concepts/multi-dimensional-arrays
+[concept-string-lists]: https://exercism.org/tracks/free-pascal/concepts/string-lists
 [ref-guide-dynamic-arrays]: https://www.freepascal.org/docs-html/3.2.2/ref/refsu14.html
 [ref-rtl-setlength]: https://www.freepascal.org/docs-html/3.2.2/rtl/system/setlength.html

@@ -2,7 +2,7 @@
 
 A [*class*][ref-guide-classes] bundles data, its *fields*, with the routines that work on it, its *methods*.
 A value of a class type is an *object*, or an *instance* of the class.
-Classes are the basis of object-oriented programming in Free Pascal, and much of the run-time library, such as `TStringList` and the exception classes from the [Exceptions concept][concept-exceptions], is made of them.
+Classes are the basis of object-oriented programming in Free Pascal, and much of the run-time library, such as `TStringList`, from the [String Lists concept][concept-string-lists], and the exception classes from the [Exceptions concept][concept-exceptions], is made of them.
 
 ## Declaring a class
 
@@ -189,10 +189,14 @@ A Free Pascal class is much like a class in Java, C# or Python, and objects are 
 Java, C# and Python free objects themselves, with a garbage collector, so they have no `Free`; C++ has destructors, and frees an object when it goes out of scope or is deleted, much as Free Pascal does with `Free`.
 `Self` is `this` in Java, C# and C++, and `self` in Python, where it is written out as each method's first parameter.
 
+A class can also promise to provide certain methods, whatever its parent: see the [Interfaces concept][concept-interfaces].
+
 [concept-exceptions]: https://exercism.org/tracks/free-pascal/concepts/exceptions
 [concept-inheritance]: https://exercism.org/tracks/free-pascal/concepts/inheritance
+[concept-interfaces]: https://exercism.org/tracks/free-pascal/concepts/interfaces
 [concept-overloading]: https://exercism.org/tracks/free-pascal/concepts/overloading
 [concept-pointers]: https://exercism.org/tracks/free-pascal/concepts/pointers
+[concept-string-lists]: https://exercism.org/tracks/free-pascal/concepts/string-lists
 [ref-guide-class-fields]: https://www.freepascal.org/docs-html/3.2.2/ref/refsu24.html
 [ref-guide-class-methods]: https://www.freepascal.org/docs-html/3.2.2/ref/refsu28.html
 [ref-guide-classes]: https://www.freepascal.org/docs-html/3.2.2/ref/refch6.html

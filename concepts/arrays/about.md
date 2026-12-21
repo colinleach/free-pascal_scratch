@@ -192,6 +192,11 @@ begin
 end;
 ```
 
+## Looking values up by a key
+
+An array is indexed by an ordinal value, such as an integer, a `Char` or an enumeration.
+To look values up by something else, such as a string, as with a dictionary in Python or an object in JavaScript, see the [Dictionaries concept][concept-dictionaries], which comes later.
+
 ## Multi-dimensional arrays
 
 An array can have several index ranges, separated by commas, which is the same as an array of arrays.
@@ -207,6 +212,7 @@ grid[2, 3] := 'X'; // the same as grid[2][3]
 ```
 
 [concept-chars]: https://exercism.org/tracks/free-pascal/concepts/chars
+[concept-dictionaries]: https://exercism.org/tracks/free-pascal/concepts/dictionaries
 [concept-dynamic-arrays]: https://exercism.org/tracks/free-pascal/concepts/dynamic-arrays
 [concept-enums]: https://exercism.org/tracks/free-pascal/concepts/enums
 [concept-loops]: https://exercism.org/tracks/free-pascal/concepts/loops

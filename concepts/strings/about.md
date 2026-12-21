@@ -178,6 +178,12 @@ second[1] := 'b';
 
 Behind the scenes, Free Pascal shares the characters until one of the strings is changed, so assigning a long string is fast.
 
+## Non-ASCII text
+
+The strings of this track hold one byte per character, which is enough for English text.
+A string in UTF-8 that holds a letter such as `é` uses two bytes for it, so `Length('café')` is 5, indexing finds the bytes, and `UpperCase` changes only the ASCII letters: `UpperCase('café')` is `'CAFé'`.
+Handling text in other languages properly is beyond this syllabus.
+
 ## Which unit?
 
 `Length`, `Copy`, `Pos`, `Delete` and `Insert` are in the `System` unit, which is always available.

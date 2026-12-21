@@ -1,8 +1,8 @@
 # About
 
-[Free Pascal][fpc-home] is one of the best programming languages ​​to learn how to code.
+[Free Pascal][fpc-home] is one of the best programming languages to learn how to code.
 
-**Free Pascal** is an open-source variant to the classic languages [Pascal][pascal] and [Object Pascal][obj-pascal] and it's compatible with ISO pascal, Mac Pascal, Turbo Pascal 7.0 and most (if not all) versions of Delphi.
+**Free Pascal** is an open-source variant to the classic languages [Pascal][pascal] and [Object Pascal][obj-pascal] and it is compatible with ISO Pascal, Mac Pascal, Turbo Pascal 7.0 and most (if not all) versions of Delphi.
 
 Compiled and strongly typed, **Free Pascal** offers robustness to develop any kind of program and/or project, from console programs to games and scientific applications.
 

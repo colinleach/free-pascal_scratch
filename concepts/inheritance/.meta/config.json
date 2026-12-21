@@ -1,5 +1,5 @@
 {
-  "blurb": "A Free Pascal class can be derived from a parent class, inheriting its fields and methods. Virtual methods are replaced in subclasses with override, abstract methods must be, inherited calls the parent's version, and is and as check an object's class at run time. Every class descends from TObject.",
+  "blurb": "A Free Pascal class can be derived from a parent class, inheriting its fields and methods; virtual methods are replaced in subclasses with override, and every class descends from TObject.",
   "authors": [
     "colinleach"
   ],

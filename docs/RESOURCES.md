@@ -11,7 +11,7 @@
 [basic-pascal-tutorial]: https://wiki.freepascal.org/Basic_Pascal_Tutorial
 [free-pascal-videos]: https://wiki.freepascal.org/Free_Pascal_videos
 [pascal-tutorial]: https://www.tutorialspoint.com/pascal/index.htm
-[user-guide]: https://www.freepascal.org/docs-html/current/user/user.html
-[fpc-reference-guide]: https://www.freepascal.org/docs-html/current/ref/ref.html
-[rtl-reference]: https://www.freepascal.org/docs-html/current/rtl/index.html
+[user-guide]: https://www.freepascal.org/docs-html/3.2.2/user/user.html
+[fpc-reference-guide]: https://www.freepascal.org/docs-html/3.2.2/ref/ref.html
+[rtl-reference]: https://www.freepascal.org/docs-html/3.2.2/rtl/index.html
 [modern_pascal]: https://castle-engine.io/modern_pascal

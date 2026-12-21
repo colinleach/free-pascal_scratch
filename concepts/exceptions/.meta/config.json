@@ -1,5 +1,5 @@
 {
-  "blurb": "Free Pascal reports errors with exceptions, objects of classes such as EDivByZero and EArgumentException from SysUtils. raise raises one, try ... except handles it with on E : EClass do, raise on its own re-raises it, and try ... finally runs clean-up code whether or not one was raised.",
+  "blurb": "Free Pascal reports errors with exceptions, objects of classes such as EDivByZero; raise raises one, try ... except handles it, and try ... finally runs clean-up code either way.",
   "authors": [
     "colinleach"
   ],

@@ -8,7 +8,9 @@ It was started on 2026-12-19.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Ballerina fork.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
-- `basics` (`lasagna`), `booleans` (`annalyns-infiltration`), `numbers` (`currency-exchange`), `conditionals` (`cars-assemble`), `strings` (`log-levels`), `loops` (`interest-is-interesting`), `case-statements` (`blackjack`), `chars` (`squeaky-clean`), `arrays` (`bird-watcher`), `dynamic-arrays` (`elyses-enchantments`), `procedures` (`lasagna-master`), `default-parameters` (`lillys-lasagna-leftovers`), `enums` (`logs-logs-logs`), `sets` (`attack-of-the-trolls`), `records` (`need-for-speed`), `overloading` (`wizards-and-warriors-2`), `operator-overloading` (`hyperia-forex`), `string-formatting` (`party-robot`), `multi-dimensional-arrays` (`exercism-matrix`), `procedural-types` (`cheese-club`), `integer-types` (`hyperinflation-hits-hyperia`), `bitwise-operations` (`secrets`) and `recursion` (`pipers-pie`) are written, with `"status": "wip"`; the rest of the roadmap is still to do.
+- All 33 concepts with an exercise, and the docs-only `interfaces` and `string-lists`, are written; the roadmap has no concept left to do.
+  The exercises no longer have `"status": "wip"` in `config.json`, and the track's `concept_exercises` status is `true` (2026-12-20, after the syllabus review, `syllabus-review.md`).
+  Still to do before launch: icons for the exercises, `bin/verify-exercises-in-docker` on the concept exercises, and the open Suggestions in the review.
 
 ## Decisions
 

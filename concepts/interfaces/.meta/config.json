@@ -1,5 +1,5 @@
 {
-  "blurb": "A Free Pascal interface lists methods that any class can implement, whatever its parent. In ObjFPC mode interfaces are COM interfaces, and objects used through them are reference counted, usually through TInterfacedObject; CORBA interfaces are not counted, and their objects are freed by hand.",
+  "blurb": "A Free Pascal interface lists methods that any class can implement, whatever its parent; COM interfaces count references to their objects, usually through TInterfacedObject.",
   "authors": [
     "colinleach"
   ],

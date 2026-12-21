@@ -8,7 +8,7 @@
     "representer": false,
     "analyzer": false
   },
-  "blurb": "Free Pascal is an open-source variant to the classic languages Pascal and Object Pascal and it's compatible with ISO pascal, Mac Pascal, Turbo Pascal 7.0 and most (if not all) versions of Delphi",
+  "blurb": "Free Pascal is an open-source variant to the classic languages Pascal and Object Pascal and it is compatible with ISO Pascal, Mac Pascal, Turbo Pascal 7.0 and most (if not all) versions of Delphi",
   "version": 3,
   "online_editor": {
     "indent_style": "space",
