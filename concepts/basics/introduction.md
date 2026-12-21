@@ -82,10 +82,21 @@ end;
 FrameLength(3, 1) // => 20
 ```
 
+Parameters of the same type can share one declaration: the heading above can also be written like this, and means the same:
+
+```pascal
+function FrameLength(const length, gap : integer) : integer;
+```
+
 ## Statements
 
 Each statement ends with a semicolon, and statements run in order, from top to bottom.
 A statement can run over several lines, and the layout is up to you: this track indents by two spaces.
+
+## Printing
+
+`writeln` prints its arguments, then starts a new line, as in `writeln(Perimeter(3))`, which prints `12`.
+It is useful for finding out what your code is doing, but the tests on this track never ask you to print anything.
 
 ## Variables
 
