@@ -31,8 +31,6 @@ end;
 
 Records can be generic too, with `generic TPair<A, B> = record`.
 
-A method's parameter cannot have the same name as a member of its class: Pascal ignores case, so a parameter `contents` beside the method `Contents` is the compile error `Duplicate identifier "Contents"`.
-This applies to every class, not only generic ones.
 
 ## Specializing
 

@@ -97,7 +97,8 @@ counter := nil;
 ```
 
 `New` sets the fields of a managed type, such as a `string` or a dynamic array, to empty values, and `Dispose` frees them; other values start with whatever was in memory before.
-`Dispose(p)` when `p` is `nil` does nothing.
+`Dispose(p)` when `p` is `nil` does nothing for a pointer to a simple type, such as an `integer` or a `double`.
+For a pointer to a record that holds a managed field, such as a `string`, it raises an `EAccessViolation`, so check `p <> nil` first.
 
 `GetMem` and `FreeMem` allocate and free a number of bytes, without regard to type; they are for low-level code, and do not set up managed fields.
 

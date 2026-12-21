@@ -46,6 +46,7 @@ arrays -->|dynamic-arrays| dynamic-arrays["elyses-enchantments"]
 style dynamic-arrays fill:#0f0
 
 arrays -->|procedures| procedures["lasagna-master"]
+strings -->|procedures| procedures["lasagna-master"]
 style procedures fill:#0f0
 
 procedures -->|default-parameters| default-parameters["lillys-lasagna-leftovers"]
@@ -88,7 +89,6 @@ conditionals -->|recursion| recursion["pipers-pie"]
 style recursion fill:#0f0
 
 records -->|pointers| pointers["election-day"]
-strings -->|pointers| pointers["election-day"]
 style pointers fill:#0f0
 
 string-formatting -->|exceptions| exceptions["calculator-conundrum"]

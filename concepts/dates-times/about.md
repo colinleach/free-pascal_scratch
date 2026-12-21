@@ -116,7 +116,7 @@ Some pitfalls:
 - `m` and `mm` mean the *minute* when they come straight after `h` or `hh`, as in `'hh:mm'`; `n` and `nn` always mean the minute, so they are clearer.
 - `/` is replaced by the date separator, from `DefaultFormatSettings.DateSeparator`, which is `-` in Free Pascal unless the program changes it: `FormatDateTime('dd/mm/yyyy', t)` gives `'05-07-2023'`.
   Write `'dd"/"mm"/"yyyy'` for a slash.
-- Letters outside quotes are read as codes: text such as `at`, whose `t` is not a code, raises `EConvertError: Illegal character in format string`.
+- Letters outside quotes are read as codes, and not every code is listed here: the `a` of `at` starts the `am/pm` codes, so `'hh:nn at'` raises `EConvertError: Illegal character in format string`, and `'hh the'` gives `13 13:4513E` with no error, because the `t` and `e` are read as codes too.
   Put text in double quotes, as in `'hh:nn "at the latest"'`.
 
 The names of days and months come from `DefaultFormatSettings`, which holds English names unless the program uses the `clocale` unit or changes them.

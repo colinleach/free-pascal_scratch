@@ -84,7 +84,8 @@ Shifting left by `n` multiplies by 2 to the power `n`, as long as no `1` bits ar
 ### Negative numbers
 
 `shr` always brings in `0` bits from the left, even for a negative number: it is a *logical* shift.
-All 32 bits of -1 are `1`, so `-1 shr 28` is 15.
+All 32 bits of an `integer` holding -1 are `1`, so shifting it right by 28 gives 15.
+The literal expression `-1 shr 28` is different: the compiler works out constant expressions in 64 bits, and gets 68719476735.
 
 ```pascal
 var

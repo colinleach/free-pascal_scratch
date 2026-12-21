@@ -3,7 +3,7 @@
   "slug": "free-pascal",
   "active": true,
   "status": {
-    "concept_exercises": false,
+    "concept_exercises": true,
     "test_runner": true,
     "representer": false,
     "analyzer": false
@@ -41,8 +41,7 @@
         "concepts": [
           "basics"
         ],
-        "prerequisites": [],
-        "status": "wip"
+        "prerequisites": []
       },
       {
         "slug": "annalyns-infiltration",
@@ -53,8 +52,7 @@
         ],
         "prerequisites": [
           "basics"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "currency-exchange",
@@ -65,8 +63,7 @@
         ],
         "prerequisites": [
           "booleans"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "cars-assemble",
@@ -77,8 +74,7 @@
         ],
         "prerequisites": [
           "numbers"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "log-levels",
@@ -89,8 +85,7 @@
         ],
         "prerequisites": [
           "conditionals"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "interest-is-interesting",
@@ -101,8 +96,7 @@
         ],
         "prerequisites": [
           "conditionals"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "blackjack",
@@ -113,8 +107,7 @@
         ],
         "prerequisites": [
           "strings"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "squeaky-clean",
@@ -126,8 +119,7 @@
         "prerequisites": [
           "strings",
           "loops"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "bird-watcher",
@@ -138,8 +130,7 @@
         ],
         "prerequisites": [
           "loops"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "elyses-enchantments",
@@ -150,8 +141,7 @@
         ],
         "prerequisites": [
           "arrays"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "lasagna-master",
@@ -161,9 +151,9 @@
           "procedures"
         ],
         "prerequisites": [
-          "arrays"
-        ],
-        "status": "wip"
+          "arrays",
+          "strings"
+        ]
       },
       {
         "slug": "lillys-lasagna-leftovers",
@@ -174,8 +164,7 @@
         ],
         "prerequisites": [
           "procedures"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "logs-logs-logs",
@@ -186,8 +175,7 @@
         ],
         "prerequisites": [
           "case-statements"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "attack-of-the-trolls",
@@ -198,8 +186,7 @@
         ],
         "prerequisites": [
           "enums"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "need-for-speed",
@@ -210,8 +197,7 @@
         ],
         "prerequisites": [
           "procedures"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "wizards-and-warriors-2",
@@ -224,8 +210,7 @@
           "records",
           "enums",
           "default-parameters"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "hyperia-forex",
@@ -236,8 +221,7 @@
         ],
         "prerequisites": [
           "overloading"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "party-robot",
@@ -248,8 +232,7 @@
         ],
         "prerequisites": [
           "strings"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "exercism-matrix",
@@ -260,8 +243,7 @@
         ],
         "prerequisites": [
           "dynamic-arrays"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "cheese-club",
@@ -273,8 +255,7 @@
         "prerequisites": [
           "multi-dimensional-arrays",
           "procedures"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "hyperinflation-hits-hyperia",
@@ -285,8 +266,7 @@
         ],
         "prerequisites": [
           "strings"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "secrets",
@@ -297,8 +277,7 @@
         ],
         "prerequisites": [
           "conditionals"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "pipers-pie",
@@ -309,8 +288,7 @@
         ],
         "prerequisites": [
           "conditionals"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "election-day",
@@ -322,8 +300,7 @@
         "prerequisites": [
           "records",
           "strings"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "calculator-conundrum",
@@ -335,8 +312,7 @@
         "prerequisites": [
           "string-formatting",
           "case-statements"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "ellens-alien-game",
@@ -348,8 +324,7 @@
         "prerequisites": [
           "records",
           "exceptions"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "weighing-machine",
@@ -360,8 +335,7 @@
         ],
         "prerequisites": [
           "classes"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "wizards-and-warriors",
@@ -372,8 +346,7 @@
         ],
         "prerequisites": [
           "classes"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "gross-store",
@@ -384,8 +357,7 @@
         ],
         "prerequisites": [
           "classes"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "treasure-chest",
@@ -396,8 +368,7 @@
         ],
         "prerequisites": [
           "dictionaries"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "regular-chatbot",
@@ -408,8 +379,7 @@
         ],
         "prerequisites": [
           "classes"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "captains-log",
@@ -420,8 +390,7 @@
         ],
         "prerequisites": [
           "string-formatting"
-        ],
-        "status": "wip"
+        ]
       },
       {
         "slug": "booking-up-for-beauty",
@@ -433,8 +402,7 @@
         "prerequisites": [
           "string-formatting",
           "exceptions"
-        ],
-        "status": "wip"
+        ]
       }
     ],
     "practice": [

@@ -37,7 +37,7 @@
 ## 7. Release a counter
 
 - [`Dispose`][ref-rtl-dispose] frees a value made with `New`.
-- `Dispose` does nothing when given `nil`.
+- `Dispose` does nothing when given `nil` for a pointer to a simple type, but a record that holds a `string` is different: check `p <> nil` first.
 
 [concept-procedures]: https://exercism.org/tracks/free-pascal/concepts/procedures
 [concept-strings]: https://exercism.org/tracks/free-pascal/concepts/strings

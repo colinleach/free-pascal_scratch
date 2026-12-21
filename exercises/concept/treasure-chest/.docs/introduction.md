@@ -36,8 +36,6 @@ begin
 end;
 ```
 
-A method's parameter cannot have the same name as a member of its class, even in a different case: a parameter `contents` beside the method `Contents` is the compile error `Duplicate identifier`.
-
 ### Specializing
 
 A generic class is a pattern, not a class.

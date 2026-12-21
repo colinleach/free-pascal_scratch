@@ -76,7 +76,8 @@ IncMinute(t, 30) // => the same day, at 14:15
 | `s`, `ss` | the second | `0`, `00` |
 
 Other characters, such as spaces, commas, `-` and `:`, appear as they are.
-Letters, though, are read as codes, and a letter that is not a code, such as the `t` of `at`, raises an `EConvertError`.
+Letters, though, are read as codes: some are not codes and raise an `EConvertError`, and others silently become something else.
+For example, the `a` of `at` starts the `am/pm` codes, and `FormatDateTime('hh:nn at', ...)` raises an `EConvertError`, while `'hh the'` gives a wrong result with no error.
 Put text in double quotes, so that it appears as it is:
 
 ```pascal

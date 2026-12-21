@@ -53,7 +53,12 @@ Bits shifted off the end are lost, and `0` bits come in at the other end:
 ```
 
 `shr` brings in `0` bits from the left even for a negative number.
-All 32 bits of -1 are `1`, so `-1 shr 28` is 15: 28 `0` bits come in, and only 4 `1` bits are left.
+All 32 bits of an `integer` holding -1 are `1`, so shifting it right by 28 gives 15: 28 `0` bits come in, and only 4 `1` bits are left.
+
+```pascal
+value := -1;
+value shr 28 // => 15
+```
 
 ### Precedence
 

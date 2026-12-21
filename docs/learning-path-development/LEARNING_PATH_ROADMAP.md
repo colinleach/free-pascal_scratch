@@ -112,7 +112,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `procedures` ✅
 
-- **Prerequisites**: `arrays`
+- **Prerequisites**: `arrays`, `strings`
 - **Teaches**: Procedures beside functions, `var`, `out` and `const` parameters, value parameters being copies, `exit` (with and without a value), and local routines declared inside a routine.
 - **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe; Go's two return values become `out` parameters, and adding the secret ingredient changes a `var` parameter.
 - **Note**: The default parameter of Go's `PreparationTime` is left to `default-parameters`.

@@ -75,7 +75,8 @@ NewPrice(2.5)^ // => 2.5
 
 After `Dispose`, the pointer still holds the old address, but the memory there is no longer the program's to use: the pointer is *dangling*.
 Setting it to `nil` makes the mistake of using it again easier to spot.
-`Dispose(p)` when `p` is `nil` does nothing.
+`Dispose(p)` when `p` is `nil` does nothing for a pointer to a simple type, such as an `integer` or a `double`.
+For a pointer to a record that holds a `string`, it raises an `EAccessViolation`, so check `p <> nil` first.
 
 A value made with `New` and never disposed of stays in memory until the program ends: a *leak*.
 
