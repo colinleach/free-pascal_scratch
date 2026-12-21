@@ -78,4 +78,8 @@ On 2026-12-20 the user asked for the six Must Fix findings to be applied; they w
 - `strings` became a prerequisite of `procedures`, in `config.json` (`lasagna-master`) and the roadmap, and the flowchart was regenerated. The alternative, rewriting the examples without strings, was not chosen.
 - The `shr`, `Dispose(nil)`, `FormatDateTime` and `generics` claims were corrected or removed in the concept docs, the `election-day` hints and the regenerated exercise introductions.
 - `"status": "wip"` was removed from all 33 exercises and `concept_exercises` was set to `true`.
-- Still open: the Suggestions and Nits, the icon requests, `STATUS.md`, the stale `docs/` files, and running `bin/verify-exercises-in-docker`. The user has not decided on these.
+- `basics` now teaches the grouped parameter form and `writeln` (`66f7427`).
+- The Suggestions from the seven batch reports were applied (`95a0304`), except moving `exit` out of the `procedures` introduction, moving `is`, `as` and `protected` out of the `inheritance` introduction, moving generic routines out of the `generics` introduction, and changing the stub placeholder lines.
+- The structure Suggestions were applied (`0f33bc9`): the test docs, `LEARNING.md`, `RESOURCES.md`, `INSTALLATION.md` and `ABOUT.md`, shorter blurbs, links to the docs-only concepts, a note on non-ASCII text, `STATUS.md`, and a `strings` pattern in `bin/check-prerequisites`.
+- `bin/verify-exercises-in-docker` passed for all 33 concept exercises after these changes.
+- Still open, with no decision from the user: the Nits, the icon requests, `practices` and `prerequisites` for the practice exercises, prerequisites for the docs-only concepts, the unreported `task_id`, and the difficulty observations.

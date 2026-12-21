@@ -10,7 +10,9 @@ It was started on 2026-12-19.
 - The roadmap, `LEARNING_PATH_ROADMAP.md`, was written on 2026-12-19: 35 concepts, 33 with an exercise, and `interfaces` and `string-lists` docs only.
 - All 33 concepts with an exercise, and the docs-only `interfaces` and `string-lists`, are written; the roadmap has no concept left to do.
   The exercises no longer have `"status": "wip"` in `config.json`, and the track's `concept_exercises` status is `true` (2026-12-20, after the syllabus review, `syllabus-review.md`).
-  Still to do before launch: icons for the exercises, `bin/verify-exercises-in-docker` on the concept exercises, and the open Suggestions in the review.
+  `bin/verify-exercises-in-docker` passed for all 33 concept exercises on 2026-12-20.
+  The review's Must Fix findings, the batch Suggestions and most of the structure Suggestions are applied (see `syllabus-review.md`).
+  Still to do before launch: icons for the exercises, and the open items in `syllabus-review.md`.
 
 ## Decisions
 
