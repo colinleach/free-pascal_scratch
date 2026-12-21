@@ -63,12 +63,12 @@ A recursive function sometimes needs extra parameters, such as a counter that go
 Such a function is usually a *helper*, declared in the unit's `implementation` section and called by the routine in the `interface`:
 
 ```pascal
-function SumBetween(const low, high : integer) : integer;
+function SumBetween(const first, last : integer) : integer;
 begin
-  if low > high then
+  if first > last then
     result := 0
   else
-    result := low + SumBetween(low + 1, high);
+    result := first + SumBetween(first + 1, last);
 end;
 
 function SumTo(const n : integer) : integer;

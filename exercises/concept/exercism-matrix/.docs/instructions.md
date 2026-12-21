@@ -125,7 +125,7 @@ X                XX                X
 ## 4. Change dots to column pixel counts
 
 A dot does not have to be `1`: its number can carry other information.
-Complete the `ColumnPixelCount` function, which takes a matrix, `dots`, a `TMatrix` in which every dot is `1` and every row has the same length.
+Complete the `ColumnPixelCount` function, which takes a matrix, `dots`, a `TMatrix` in which every dot is `1`, every row has the same length, and there is at least one row.
 It returns a matrix of the same size, in which each dot is replaced by the number of dots in its column, and the background stays `0`.
 
 ```pascal

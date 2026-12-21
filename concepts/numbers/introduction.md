@@ -77,4 +77,7 @@ Round(2.5)  // => 2
 Round(3.5)  // => 4
 ```
 
+Both give an `Int64`.
+If the result is too big for the variable you assign it to, such as an `integer`, the program stops with an error.
+
 [concept-basics]: https://exercism.org/tracks/free-pascal/concepts/basics

@@ -85,7 +85,7 @@ MoveRight(p, 2);
 p.x // => 5
 ```
 
-A local variable passed to a `var` parameter must have been given a value first: otherwise the compiler gives a hint, `Local variable "p" does not seem to be initialized`, which the track's settings turn into an error.
+A local variable passed to a `var` parameter must have been given a value first: otherwise the compiler gives a hint, `Local variable "p" does not seem to be initialized` (or `Variable "p" ...` for a variable of the main program), which the track's settings turn into an error.
 `Default` is an easy way to give it one.
 
 ## Comparing records

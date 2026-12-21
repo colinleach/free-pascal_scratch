@@ -40,6 +40,8 @@ Transform('D')
 // => '-d'
 ```
 
+The code of a lowercase letter is 32 more than the code of the same capital letter.
+
 ## 4. Omit digits
 
 Change `Transform` so that it removes a digit, `0` to `9`:

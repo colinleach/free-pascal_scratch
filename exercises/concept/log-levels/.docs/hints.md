@@ -32,6 +32,7 @@
 ## 5. Convert back to the long format
 
 - The number is always the first character, and the message starts after the colon that follows it.
+- `Copy(shortLine, 1, 1)` gives the first character, as a string.
 - You can convert the number with `StrToInt`, or keep it as a string and compare it with `'1'`, `'2'` and `'3'`.
 
 [concept-conditionals]: https://exercism.org/tracks/free-pascal/concepts/conditionals

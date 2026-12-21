@@ -91,7 +91,7 @@ f(4) // => 16
 A function with no parameters can be called with empty parentheses, as in `maker()`, which makes the call clear.
 In `{$mode ObjFPC}`, `maker` alone, where a value is expected, also calls it.
 
-Calling a variable that holds `nil` stops the program with `EAccessViolation`.
+Calling a variable that holds `nil` stops the program with `EAccessViolation`, when `SysUtils` is in `uses`; without it, the program stops with run-time error 216 and no message.
 [`Assigned(f)`][ref-rtl-assigned] is `true` when `f` holds a routine:
 
 ```pascal

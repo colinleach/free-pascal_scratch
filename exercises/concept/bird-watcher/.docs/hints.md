@@ -15,6 +15,7 @@
 - Work out the index of the first day of the week: remember that `birdsPerDay` is indexed from 0, so week 1 starts at index 0.
 - `Length` gives the number of days in the log, which tells you whether the week is complete.
 - A `for` loop from the [Loops concept][concept-loops] can visit the indexes of the 7 days.
+- To return 0 for an incomplete week without leaving the function early, put the loop inside an `if` that checks that the week is complete, and let `result` stay `0` otherwise.
 - If the compiler reports `Value parameter "birdsPerDay" is assigned but never used`, read the end of the introduction.
 
 ## 3. Check for a day without birds

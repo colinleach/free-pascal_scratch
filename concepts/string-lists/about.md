@@ -74,6 +74,8 @@ names.IndexOf('bob') // => -1
 Setting `Sorted` to `true` sorts them, and keeps them sorted: `Add` then puts each new string in its place, and `Find(s, index)` uses a fast binary search.
 
 ```pascal
+list.Add('b');
+list.Add('a');
 list.Sorted := true;
 list.Add('c');
 list.Add('aa');            // a, aa, b, c

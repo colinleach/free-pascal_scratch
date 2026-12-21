@@ -45,10 +45,8 @@ HasDayWithoutBirds([2, 5, 0, 7, 4, 1])
 
 ## 4. Fix a counting mistake
 
-You realized that all the time you were counting, one bird was hiding in a far corner of the garden.
-You figured out that this bird spent every second day in your garden.
-You do not know where it was in between, but it was definitely not in your garden.
-Your bird watcher's intuition also tells you that the bird was in your garden on the first day of each week.
+You realized that all the time you were counting, one bird was hiding in a far corner of the garden, and you missed it.
+That bird was in your garden on the first day of each week, and on every second day after that.
 
 The file already declares a type for one week of counts, with the days numbered 1 to 7:
 

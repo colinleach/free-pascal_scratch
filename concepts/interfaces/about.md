@@ -159,7 +159,7 @@ type
 - Objects are created and freed as usual, with `Free` in `try ... finally`; interface variables never free them.
 - Their GUIDs are strings, such as `['IShape']`, any text that is unique.
 - `as` and `Supports` work on an object, as in `square as ISized`, but not on a variable of a CORBA interface type, where `as` is the compile error `Class or COM interface type expected`.
-- `is` does not work with CORBA interfaces.
+- `is` and `as` do not work on a variable of a CORBA interface type, but `is` works on a variable that holds an object.
 
 Some Free Pascal programmers prefer CORBA interfaces, to keep the manual memory management of the [Classes concept][concept-classes], and use COM interfaces only where reference counting is wanted.
 The directive applies to the interfaces declared after it in the same unit.

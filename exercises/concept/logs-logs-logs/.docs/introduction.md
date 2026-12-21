@@ -38,7 +38,7 @@ High(TLogLevel)     // => llFatal
 llError > llWarning // => true
 ```
 
-`Succ` of the last value, or `Pred` of the first, is an error: it raises an `ERangeError` when the program runs.
+`Succ` of the last value, or `Pred` of the first, is an error: it raises an `ERangeError`, an error that stops the program, when it runs; a constant such as `Succ(llFatal)` does not compile.
 
 An enumeration is not an integer, though: `level := 2` and `level = 0` are compile errors.
 `TLogLevel(2)` converts an integer to the value at that position, `llDebug`.

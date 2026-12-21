@@ -6,6 +6,7 @@ Whatever it is, the chest keeps it safe behind a password.
 
 The unit already declares the generic class `TTreasureChest<T>`, where `T` is the type of the treasure, with the methods you will write.
 It also declares `TTreasures`, a `TList` of treasures, which task 3 needs.
+`TTreasures` is declared inside the class, in a nested `type` section, because it uses `T`.
 The tests specialize it for several types of treasure, such as:
 
 ```pascal

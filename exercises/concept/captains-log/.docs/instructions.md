@@ -64,6 +64,8 @@ Write the function `ReplayStardate`, which takes a seed, an `integer`, and retur
 The same seed must always give the same stardate, and different seeds should give different stardates.
 
 ```pascal
-ReplayStardate(42) // => 41374.5
-ReplayStardate(42) // => 41374.5 again
+ReplayStardate(42) // => 41374.5, for example
+ReplayStardate(42) // => the same value again
 ```
+
+The value depends on how you draw the random number: `Random` and `RandomRange` give different stardates for the same seed.

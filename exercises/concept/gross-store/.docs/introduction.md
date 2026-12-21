@@ -61,7 +61,8 @@ stock.ContainsKey('kiwis') // => false
 
 `TryGetValue` checks for a key and gets its value in one call.
 Its second argument is an `out` parameter, as in the [Procedures concept][concept-procedures].
-It returns `true`, and sets that argument to the value, if the key is there, and returns `false` if it is not:
+It returns `true`, and sets that argument to the value, if the key is there.
+If the key is not there, it returns `false`, and sets the argument to the type's default value, `0` for an `integer`:
 
 ```pascal
 var

@@ -85,7 +85,8 @@ counter.Free;
 ```
 
 An object stays in memory until `Free` frees it.
-To make sure that `Free` runs even when an exception is raised, from the [Exceptions concept][concept-exceptions], put the code that uses the object in a `try ... finally` statement:
+To make sure that `Free` runs even when an exception is raised, from the [Exceptions concept][concept-exceptions], put the code that uses the object in a `try ... finally` statement.
+The `finally` part runs whether or not an exception is raised:
 
 ```pascal
 counter := TCounter.Create(5);
@@ -96,6 +97,7 @@ finally
 end;
 ```
 
+A class variable that refers to no object holds `nil`, but a local variable that was never assigned holds nothing useful.
 Calling a method on a variable that was never given an object is a mistake that the compiler warns about: `Local variable "counter" does not seem to be initialized`.
 
 ## Objects are references

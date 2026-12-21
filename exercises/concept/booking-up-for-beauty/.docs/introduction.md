@@ -36,6 +36,9 @@ A date that does not exist, such as `EncodeDate(2023, 2, 30)`, raises an `EConve
 `DateUtils` has a function for each part:
 
 ```pascal
+var
+  t : TDateTime;
+
 t := EncodeDateTime(2023, 7, 25, 13, 45, 0, 0);
 YearOf(t)   // => 2023
 MonthOf(t)  // => 7

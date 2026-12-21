@@ -38,7 +38,7 @@ A number is not converted to a string by itself: `'Total: ' + 5` is a compile er
 StrToInt('42') + 1      // => 43
 ```
 
-`StrToInt` raises an error, `EConvertError`, if the string is not a whole number.
+`StrToInt` raises an error, `EConvertError`, if the string is not a whole number: the program stops with that error.
 
 ### Length and positions
 

@@ -37,7 +37,8 @@ A *mask* is a value whose `1` bits pick out the positions to work on:
 
 - `value or mask` sets the bits of the mask to `1`;
 - `value xor mask` flips the bits of the mask;
-- `value and mask` keeps only the bits of the mask, and clears the rest to `0`.
+- `value and mask` keeps only the bits of the mask, and clears the rest to `0`;
+- `value and not mask` does the opposite: it clears the bits of the mask to `0`, and keeps the rest.
 
 ## `shl` and `shr`
 

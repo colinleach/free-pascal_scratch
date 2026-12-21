@@ -82,6 +82,7 @@ Random(1000) // => 374 again, then 796
 ```
 
 The sequence for a given seed depends on the generator, and so can change between versions of Free Pascal; do not rely on particular values.
+Even within one version, `Random` and `RandomRange` draw differently, so the same seed can give different numbers from each.
 
 There is a single generator for the whole program, so every unit that calls `Random` takes numbers from the same sequence.
 

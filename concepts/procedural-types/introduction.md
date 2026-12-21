@@ -72,6 +72,16 @@ Another is `Filter`, which keeps only the values for which a test is `true`.
 It takes a parameter of type `TIntTest`, calls it for each value, and adds the value to its result when the test gives `true`:
 
 ```pascal
+function Filter(const values : array of integer; const test : TIntTest) : TIntArray;
+var
+  value : integer;
+begin
+  result := [];
+  for value in values do
+    if test(value) then
+      result := Concat(result, [value]);
+end;
+
 function IsEven(const x : integer) : boolean;
 begin
   result := x mod 2 = 0;

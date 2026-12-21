@@ -50,6 +50,7 @@ end;
 ```
 
 Here `inherited Create('square')` runs `TShape.Create`, which sets `FName`.
+A subclass's constructor may take different parameters from its parent's, as `TSquare.Create` does, and it does not need `override`.
 
 ### `virtual` and `override`
 

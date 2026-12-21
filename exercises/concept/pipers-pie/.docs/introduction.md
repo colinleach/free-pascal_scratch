@@ -52,12 +52,12 @@ A recursive function sometimes needs more parameters than the task gives, such a
 Write a recursive *helper* function, declared in the unit's `implementation` section, before the function that uses it, and call it from the function the task asks for:
 
 ```pascal
-function SumBetween(const low, high : integer) : integer;
+function SumBetween(const first, last : integer) : integer;
 begin
-  if low > high then
+  if first > last then
     result := 0
   else
-    result := low + SumBetween(low + 1, high);
+    result := first + SumBetween(first + 1, last);
 end;
 
 function SumTo(const n : integer) : integer;

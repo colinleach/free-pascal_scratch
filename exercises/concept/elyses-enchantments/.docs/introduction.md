@@ -51,6 +51,7 @@ The run-time library has routines that build new arrays from old ones, or change
 | Routine                   | What it does                                                   |
 | ------------------------- | -------------------------------------------------------------- |
 | `Copy(a)`                 | returns a copy of `a`                                          |
+| `Copy(a, index)`          | returns a copy of the values of `a` from `index` to the end    |
 | `Copy(a, index, count)`   | returns a copy of `count` values of `a`, starting at `index`   |
 | `Concat(a, b)`            | returns the values of `a` followed by those of `b`             |
 | `Insert(value, a, index)` | puts `value` into `a` at `index`, moving later values up       |
